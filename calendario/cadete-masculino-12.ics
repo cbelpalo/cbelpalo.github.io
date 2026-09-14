@@ -1,0 +1,295 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Cadete Masculino 12 · Cris Bazalo
+X-WR-CALDESC:Partidos de Cadete Masculino 12 · Cris Bazalo (CB El Palo)\, 
+ temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y resultado
+ s.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:525432@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261017T103000Z
+DTEND:20261017T123000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB Álora 20-108 CB El Palo
+LOCATION:Pabellón Antonio Henares\, Avda. Pablo Ruiz Picasso\, Álora\, M
+ álaga
+DESCRIPTION:Cadete · Oro · Jornada 1\nVictoria · parciales 4-26\, 2-34\,
+  2-28\, 12-20\nTodos los partidos: https://cbelpalo.github.io/?periodo=tem
+ porada&equipos=cadete-masculino-12#p-525432
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-525432
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525433@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261024T113000Z
+DTEND:20261024T133000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo 54-49 San Estanisl
+ ao de Kostka
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 2\nPista 3\nVictoria · parciales 24-1
+ 5\, 10-9\, 8-12\, 12-13\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=cadete-masculino-12#p-525433
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-525433
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525438@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261107T103000Z
+DTEND:20261107T123000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo 98-24 EB Alhaurín
+  El Grande
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 3\nPista 3\nVictoria · parciales 25-8
+ \, 16-4\, 29-6\, 28-6\nTodos los partidos: https://cbelpalo.github.io/?per
+ iodo=temporada&equipos=cadete-masculino-12#p-525438
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-525438
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525440@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261114T093000Z
+DTEND:20261114T113000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB Campillos 6-80 CB El Palo
+LOCATION:Pabellón Municipal Campillos\, Avda. Gerardo Fernández s/n\, Cam
+ pillos\, Málaga
+DESCRIPTION:Cadete · Oro · Jornada 4\nVictoria · parciales 0-26\, 2-11\,
+  2-19\, 2-24\nTodos los partidos: https://cbelpalo.github.io/?periodo=temp
+ orada&equipos=cadete-masculino-12#p-525440
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-525440
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525443@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261128T101000Z
+DTEND:20261128T121000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo 60-42 Teresianas
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 5\nPista 3\nVictoria · parciales 17-1
+ 4\, 29-8\, 6-13\, 8-7\nTodos los partidos: https://cbelpalo.github.io/?per
+ iodo=temporada&equipos=cadete-masculino-12#p-525443
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-525443
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536987@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261213T100000Z
+DTEND:20261213T120000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB Alhaurín de La Torre´11 
+ – CB El Palo
+LOCATION:Pabellón Blas Infante\, AVD. BLAS INFANTE\, S/N\, Alhaurín de la
+  Torre\, Málaga
+GEO:36.65947;-4.56992
+DESCRIPTION:Cadete · Oro · Jornada 1\nPista 2\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-5369
+ 87
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-536987
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536995@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T103000Z
+DTEND:20270116T123000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo – CD 3Cero5 Mál
+ aga
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 3\nPista 3\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-5369
+ 95
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-536995
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536997@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270124T103000Z
+DTEND:20270124T123000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · Clinident CB Torcal´11 – C
+ B El Palo
+LOCATION:Pabellón 15 de julio\, Calle Juan Pablo II\, nº2 \, Antequera\, 
+ Málaga
+DESCRIPTION:Cadete · Oro · Jornada 4\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-536997
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-536997
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537002@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270130T103000Z
+DTEND:20270130T123000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo – MBK´12 Azul
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 5\nPista 3\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-5370
+ 02
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537002
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537006@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270207T180000Z
+DTEND:20270207T200000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · Recoletas Salud´11 Marbella 
+ Basket – CB El Palo
+LOCATION:Pabellón Bello Horizonte - Carlos Cabezas\, Camino Cristo de los 
+ molinos 24\, 29603\, Marbella\, Marbella\, Málaga
+GEO:36.5129952;-4.858492
+DESCRIPTION:Cadete · Oro · Jornada 6\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-537006
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537006
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537009@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270213T103000Z
+DTEND:20270213T123000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo – Rincón Basket
+  Club '11 Lucasa Inmobiliaria
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 7\nPista 3\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-5370
+ 09
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537009
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537015@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270220T103000Z
+DTEND:20270220T123000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo – CB Alhaurín d
+ e La Torre´11
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 8\nPista 3\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-5370
+ 15
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537015
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537023@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270313T160000Z
+DTEND:20270313T180000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CD 3Cero5 Málaga – CB El P
+ alo
+LOCATION:IES Teatinos\, Plaza Rudyard Kipling\, 2\, Málaga\, Málaga
+DESCRIPTION:Cadete · Oro · Jornada 10\nTodos los partidos: https://cbelpa
+ lo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-537023
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537023
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537025@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270403T093000Z
+DTEND:20270403T113000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo – Clinident CB T
+ orcal´11
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 11\nPista 3\nTodos los partidos: https
+ ://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-537
+ 025
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537025
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537030@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270411T150000Z
+DTEND:20270411T170000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · MBK´12 Azul – CB El Palo
+LOCATION:CEIP Luis Buñuel\, C/ Tamayo y Baus\, 40\, Málaga\, Málaga
+DESCRIPTION:Cadete · Oro · Jornada 12\nTodos los partidos: https://cbelpa
+ lo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-537030
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537030
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537034@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270417T093000Z
+DTEND:20270417T113000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · CB El Palo – Recoletas Salu
+ d´11 Marbella Basket
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 13\nPista 3\nTodos los partidos: https
+ ://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-537
+ 034
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537034
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537037@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270425T073000Z
+DTEND:20270425T093000Z
+SUMMARY:Cadete Masculino 12 · Cris Bazalo · Rincón Basket Club '11 Lucas
+ a Inmobiliaria – CB El Palo
+LOCATION:Pabellón Rubén Ruzafa\, C/ Oleaje\, nº 1 (Torre de Benagalbón)
+ \, Rincón de la Victoria\, Málaga
+GEO:36.71454;-4.25326
+DESCRIPTION:Cadete · Oro · Jornada 14\nTodos los partidos: https://cbelpa
+ lo.github.io/?periodo=temporada&equipos=cadete-masculino-12#p-537037
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12#p-537037
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

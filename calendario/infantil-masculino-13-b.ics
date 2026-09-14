@@ -1,0 +1,435 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Infantil Masculino 13 · Dani Garrido
+X-WR-CALDESC:Partidos de Infantil Masculino 13 · Dani Garrido (CB El Palo)
+ \, temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y result
+ ados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:527761@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261023T160000Z
+DTEND:20261023T180000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CD La Goleta 13-14 El Rinc
+ ón de Morda 31-66 CB El Palo
+LOCATION:Colegio San Juan de Dios Goleta\, Calle Cruz del Molinillo\, 2\, M
+ álaga\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 1\nVictoria · parciales 9-26\, 3-6\
+ , 7-16\, 12-18\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-masculino-13-b#p-527761
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-527761
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527766@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261024T093000Z
+DTEND:20261024T113000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo 52-2 Rincón Ba
+ sket Club '14 Autocares Valle Niza
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 2\nVictoria · parciales 44-2\, 8-0\
+ , 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=tempo
+ rada&equipos=infantil-masculino-13-b#p-527766
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-527766
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527770@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261031T110000Z
+DTEND:20261031T130000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB Cártama 12-63 CB El Pa
+ lo
+LOCATION:Ciudad Deportiva Cártama\, C/ La Feria s/n\, Cártama\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 3\nVictoria · parciales 2-33\, 10-1
+ 8\, 0-12\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-masculino-13-b#p-527770
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-527770
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527773@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261107T083000Z
+DTEND:20261107T103000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo 60-55 CD Gamarr
+ a El Pinsapo
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 4\nVictoria · parciales 19-8\, 15-1
+ 0\, 6-17\, 20-20\nTodos los partidos: https://cbelpalo.github.io/?periodo=
+ temporada&equipos=infantil-masculino-13-b#p-527773
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-527773
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527779@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261114T083000Z
+DTEND:20261114T103000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CDC Los Olivos 64-59 CB El
+  Palo
+LOCATION:Colegio Los Olivos\, Julio Verne\, 8\, Málaga\, Málaga
+GEO:36.73442;-4.46683
+DESCRIPTION:Infantil · Oro · Jornada 5\nDerrota · parciales 17-17\, 15-1
+ 0\, 14-10\, 18-22\nTodos los partidos: https://cbelpalo.github.io/?periodo
+ =temporada&equipos=infantil-masculino-13-b#p-527779
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-527779
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527780@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261122T123000Z
+DTEND:20261122T143000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CD Puerta Oscura 45-55 CB 
+ El Palo
+LOCATION:IES Jardines de Puerta Oscura\, C/Mirazucenas 6\, Málaga\, Málag
+ a
+GEO:36.73144;-4.43903
+DESCRIPTION:Infantil · Oro · Jornada 6\nVictoria · parciales 8-15\, 8-19
+ \, 6-16\, 23-5\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-masculino-13-b#p-527780
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-527780
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527787@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261128T083000Z
+DTEND:20261128T103000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo 57-28 EB Alhaur
+ ín El Grande
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 7\nVictoria · parciales 21-7\, 14-1
+ 1\, 12-6\, 10-4\nTodos los partidos: https://cbelpalo.github.io/?periodo=t
+ emporada&equipos=infantil-masculino-13-b#p-527787
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-527787
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537521@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo 60-55 CD Gamarr
+ a El Pinsapo (hora por confirmar)
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 1\nVictoria\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b
+ #p-537521
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537521
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537526@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · Adesa Málaga '13 – CB E
+ l Palo
+LOCATION:Colegio Salesiano San Bartolomé\, C/ Eduardo Domínguez Ávila\, 
+ 19\, Málaga\, Málaga
+GEO:36.73119;-4.42158
+DESCRIPTION:Infantil · Oro · Jornada 2\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537526
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537526
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537531@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261219T083000Z
+DTEND:20261219T103000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo – Inmoporsan 
+ CB Algazara´13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 3\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537531
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537531
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537536@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270109T103000Z
+DTEND:20270109T123000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · Teresianas – CB El Palo
+LOCATION:Colegio Teresianas\, C/ Cañadas de los Ingleses\, 4\, Málaga\, M
+ álaga
+GEO:36.72167;-4.40585
+DESCRIPTION:Infantil · Oro · Jornada 4\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537536
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537536
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537541@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T083000Z
+DTEND:20270116T103000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo – Lucasa Inmo
+ biliaria TBC
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 5\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537541
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537541
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537546@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270123T120000Z
+DTEND:20270123T140000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · Atmoss Lighting Basket Nor
+ te – CB El Palo
+LOCATION:IES Sierra Bermeja\, C. Potro de Córdoba\, 4\, Málaga\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 6\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537546
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537546
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537551@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270130T083000Z
+DTEND:20270130T103000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo – CB San Pedr
+ o Rojo
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 7\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537551
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537551
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537556@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270206T083000Z
+DTEND:20270206T103000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · Infantil Masculino 13 – 
+ Infantil Masculino 14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 8\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537556
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537556
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537561@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270213T103000Z
+DTEND:20270213T123000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · EBG´13 – CB El Palo
+LOCATION:IES Emilio Prados\, C. Luis Barahona de Soto\, 16\, Carretera de C
+ ádiz\, 29004 Málaga\, Málaga\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 9\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537561
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537561
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537566@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270305T160000Z
+DTEND:20270305T180000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CD Gamarra El Pinsapo – 
+ CB El Palo
+LOCATION:Colegio Gamarra\, C/Doctor Lazárraga 14\, Málaga\, Málaga
+GEO:36.72375;-4.44095
+DESCRIPTION:Infantil · Oro · Jornada 10\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537566
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537566
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537571@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270313T083000Z
+DTEND:20270313T103000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo – Adesa Mála
+ ga '13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 11\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537571
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537571
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537576@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270404T082000Z
+DTEND:20270404T102000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · Inmoporsan CB Algazara´13
+  – CB El Palo
+LOCATION:Pabellón Blas Infante\, AVD. BLAS INFANTE\, S/N\, Alhaurín de la
+  Torre\, Málaga
+GEO:36.65947;-4.56992
+DESCRIPTION:Infantil · Oro · Jornada 12\nPista 1\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b
+ #p-537576
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537576
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537581@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270410T073000Z
+DTEND:20270410T093000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo – Teresianas
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 13\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537581
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537581
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537586@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270417T093000Z
+DTEND:20270417T113000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · Lucasa Inmobiliaria TBC 
+ – CB El Palo
+LOCATION:Pabellón Paco Aguilar\, C. Verano\, 16\, 29700 Vélez-Málaga\, M
+ álaga\, Vélez-Málaga\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 14\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537586
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537586
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537591@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270424T073000Z
+DTEND:20270424T093000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo – Atmoss Ligh
+ ting Basket Norte
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 15\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537591
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537591
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537596@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270508T073000Z
+DTEND:20270508T093000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB San Pedro Rojo – CB E
+ l Palo
+LOCATION:Pabellón Sergio Scariolo\, C/ Lyon 1\, San Pedro de Alcántara\, 
+ Málaga
+DESCRIPTION:Infantil · Oro · Jornada 16\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537596
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537596
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537601@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270515T073000Z
+DTEND:20270515T093000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · Infantil Masculino 14 – 
+ Infantil Masculino 13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 17\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537601
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537601
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537606@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270522T073000Z
+DTEND:20270522T093000Z
+SUMMARY:Infantil Masculino 13 · Dani Garrido · CB El Palo – EBG´13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 18\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-13-b#p-537606
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-b#p-537606
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

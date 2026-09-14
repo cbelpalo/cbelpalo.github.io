@@ -1,0 +1,366 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Infantil Masculino 14 · Alberto Gómez
+X-WR-CALDESC:Partidos de Infantil Masculino 14 · Alberto Gómez (CB El Pal
+ o)\, temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y resu
+ ltados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:528549@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261020T172000Z
+DTEND:20261020T192000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo 47-69 Inmopor
+ san CB Algazara´14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 1\nDerrota · parciales 11-
+ 14\, 14-17\, 14-21\, 8-17\nTodos los partidos: https://cbelpalo.github.io/
+ ?periodo=temporada&equipos=infantil-masculino-14-b#p-528549
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-528549
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528553@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261024T093000Z
+DTEND:20261024T113000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · EBG´14 46-35 CB El Palo
+LOCATION:IES Litoral (PABELLÓN)\, Camino de la Térmica\, 4\, 29004\, Mál
+ aga\, Málaga\, Málaga
+GEO:36.69018;-4.44716
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 2\nDerrota · parciales 12-
+ 6\, 10-8\, 14-10\, 10-11\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=infantil-masculino-14-b#p-528553
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-528553
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528556@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261031T103000Z
+DTEND:20261031T123000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo 51-11 CB Camp
+ illos
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 3\nVictoria · parciales 14
+ -2\, 21-4\, 6-5\, 10-0\nTodos los partidos: https://cbelpalo.github.io/?pe
+ riodo=temporada&equipos=infantil-masculino-14-b#p-528556
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-528556
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528562@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261107T093000Z
+DTEND:20261107T113000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB Ciudad de Melilla´14
+  16-67 CB El Palo
+LOCATION:Pistas Pepe Román (Girón) - CB Ciudad de Melilla\, Calle Guadiar
+ o 10\, 29003 \, Málaga\, Málaga
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 4\nVictoria · parciales 5-
+ 17\, 4-17\, 7-19\, 0-14\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=infantil-masculino-14-b#p-528562
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-528562
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528570@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261121T103000Z
+DTEND:20261121T123000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo 65-30 CP Mija
+ s Autos Moliére Baloncesto
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 6\nVictoria · parciales 12
+ -16\, 9-4\, 21-5\, 23-5\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=infantil-masculino-14-b#p-528570
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-528570
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528572@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261128T093000Z
+DTEND:20261128T113000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · Miramar Torremolinos'14 
+ 45-42 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 7\nDerrota · parciales 12-
+ 4\, 9-12\, 17-8\, 7-18\nTodos los partidos: https://cbelpalo.github.io/?pe
+ riodo=temporada&equipos=infantil-masculino-14-b#p-528572
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-528572
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537162@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261219T090000Z
+DTEND:20261219T110000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CD Lourdes – CB El Pal
+ o
+LOCATION:Pabellón Colegio Ntra.Sra.de Lourdes de Coín\, C/Camino de los L
+ lanos s/n\, Urb. Miravalle\, Coín\, Málaga
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 2\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b#
+ p-537162
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537162
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537160@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261220T103000Z
+DTEND:20261220T123000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo – Prebetong
+  Áridos Manilva Basket´14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 1\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b#
+ p-537160
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537160
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537167@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T103000Z
+DTEND:20270116T123000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo – MBK Azul
+ ´14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 3\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b#
+ p-537167
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537167
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537171@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270123T092000Z
+DTEND:20270123T112000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB Alhaurín de La Torre
+ ´14 – CB El Palo
+LOCATION:Pabellón Blas Infante\, AVD. BLAS INFANTE\, S/N\, Alhaurín de la
+  Torre\, Málaga
+GEO:36.65947;-4.56992
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 4\nPista 1\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-mascul
+ ino-14-b#p-537171
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537171
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537174@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270130T103000Z
+DTEND:20270130T123000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo – Rincón B
+ asket Club '14 Refermo
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 5\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b#
+ p-537174
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537174
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537180@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270206T103000Z
+DTEND:20270206T123000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · Garre Asesores CB San Pe
+ dro´14 – CB El Palo
+LOCATION:Pabellón Sergio Scariolo\, C/ Lyon 1\, San Pedro de Alcántara\, 
+ Málaga
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 6\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b#
+ p-537180
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537180
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537181@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270213T103000Z
+DTEND:20270213T123000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo – Miramar T
+ orremolinos'14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 7\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b#
+ p-537181
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537181
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537188@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270306T160000Z
+DTEND:20270306T180000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · Prebetong Áridos Manilv
+ a Basket´14 – CB El Palo
+LOCATION:Pabellón Las Viñas\, Arrabal Estadio Municipal\, 2\, 29691 Manil
+ va\, Málaga\, Manilva\, Málaga
+GEO:36.37752;-5.25409
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 8\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b#
+ p-537188
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537188
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537190@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270313T103000Z
+DTEND:20270313T123000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo – CD Lourde
+ s
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 9\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b#
+ p-537190
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537190
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537195@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270403T083000Z
+DTEND:20270403T103000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · MBK Azul´14 – CB El P
+ alo
+LOCATION:CEIP Tierno Galván\, Calle de Sófocles\, 1\, Málaga\, Málaga
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 10\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b
+ #p-537195
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537195
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537199@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270410T093000Z
+DTEND:20270410T113000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo – CB Alhaur
+ ín de La Torre´14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 11\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b
+ #p-537199
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537199
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537202@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270417T100000Z
+DTEND:20270417T120000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · Rincón Basket Club '14 
+ Refermo – CB El Palo
+LOCATION:CEIP Gregorio Marañón\, Pº Filipinas\, 2. 29720 La Cala del Mor
+ al\, Rincón de la Victoria\, Málaga
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 12\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b
+ #p-537202
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537202
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537208@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270424T093000Z
+DTEND:20270424T113000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · CB El Palo – Garre Ase
+ sores CB San Pedro´14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 13\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b
+ #p-537208
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537208
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537209@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270508T083000Z
+DTEND:20270508T103000Z
+SUMMARY:Infantil Masculino 14 · Alberto Gómez · Miramar Torremolinos'14 
+ – CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Infantil 1er Año · Oro · Jornada 14\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14-b
+ #p-537209
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14-b#p-537209
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

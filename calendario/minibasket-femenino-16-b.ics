@@ -1,0 +1,367 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Minibasket Femenino 16 · Laura Ruiz
+X-WR-CALDESC:Partidos de Minibasket Femenino 16 · Laura Ruiz (CB El Palo)\
+ , temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y resulta
+ dos.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:529412@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261106T155000Z
+DTEND:20261106T175000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo 10-51 AD Asunci
+ ón Málaga "B"
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 4\nDerrota · parciales 0
+ -29\, 7-12\, 3-10\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.
+ github.io/?periodo=temporada&equipos=minibasket-femenino-16-b#p-529412
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-529412
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529407@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261107T103000Z
+DTEND:20261107T123000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo 66-44 CP Mijas A
+ utos Molière Baloncesto´16
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 2\nVictoria · parciales 
+ 12-2\, 6-6\, 16-10\, 14-8\, 6-10\, 12-8\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=minibasket-femenino-16-b#p-529407
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-529407
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529409@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261115T090000Z
+DTEND:20261115T110000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB Rincón de La Victoria´
+ 16 Linasson Group 12-53 CB El Palo
+LOCATION:Pabellón Rubén Ruzafa\, C/ Oleaje\, nº 1 (Torre de Benagalbón)
+ \, Rincón de la Victoria\, Málaga
+GEO:36.71454;-4.25326
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 3\nPista anexo\nVictoria 
+ · parciales 4-15\, 4-10\, 4-3\, 0-25\, 0-0\, 0-0\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16-
+ b#p-529409
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-529409
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529416@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261118T164500Z
+DTEND:20261118T184500Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · Teresianas´16 60-51 CB El 
+ Palo
+LOCATION:Colegio Teresianas\, C/ Cañadas de los Ingleses\, 4\, Málaga\, M
+ álaga
+GEO:36.72167;-4.40585
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 5\nDerrota · parciales 1
+ 2-16\, 17-4\, 2-15\, 10-5\, 9-6\, 10-5\nTodos los partidos: https://cbelpa
+ lo.github.io/?periodo=temporada&equipos=minibasket-femenino-16-b#p-529416
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-529416
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538687@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261213T093000Z
+DTEND:20261213T113000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · Inmoporsan CB Algazara´16 
+ – CB El Palo
+LOCATION:CEIP Maruja Mallo\, Urbanización Taralpe\, C. Nelson Mandela\, s/
+ n\, 29130 Alhaurín de la Torre\, Alhaurín de la Torre\, Málaga
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 1\nTodos los partidos: ht
+ tps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16
+ -b#p-538687
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538687
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538699@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T123000Z
+DTEND:20270116T143000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CP Mijas Autos Molière Bal
+ oncesto´16 – CB El Palo
+LOCATION:Ciudad deportiva Regino Hernández de Las Lagunas\, Camino del Alb
+ ero 14\, Mijas\, Málaga
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 4\nTodos los partidos: ht
+ tps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16
+ -b#p-538699
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538699
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538697@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270118T171500Z
+DTEND:20270118T191500Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo – CB Rincón d
+ e La Victoria´16 Linasson Group
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 3\nTodos los partidos: ht
+ tps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16
+ -b#p-538697
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538697
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538706@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270123T103000Z
+DTEND:20270123T123000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · Minibasket Femenino 16 – 
+ Minibasket Femenino 17
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 5\nTodos los partidos: ht
+ tps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16
+ -b#p-538706
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538706
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538710@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270130T103000Z
+DTEND:20270130T123000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB Salliver Fuengirola Higu
+ erón Resort Blanco – CB El Palo
+LOCATION:Colegio Salliver\, Avda. Finlandia\, 4\, Fuengirola\, Málaga
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 6\nTodos los partidos: ht
+ tps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16
+ -b#p-538710
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538710
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538715@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270206T103000Z
+DTEND:20270206T123000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo – Miramar Torr
+ emolinos´16
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 7\nTodos los partidos: ht
+ tps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16
+ -b#p-538715
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538715
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538721@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270212T160000Z
+DTEND:20270212T180000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · Framasa Deportivo Coín –
+  CB El Palo
+LOCATION:Polideportivo Municipal Coín\, Calle San Boi s/n\, Coín\, Málag
+ a
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 8\nTodos los partidos: ht
+ tps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16
+ -b#p-538721
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538721
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538724@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270220T103000Z
+DTEND:20270220T123000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo – San Agustín
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 9\nTodos los partidos: ht
+ tps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16
+ -b#p-538724
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538724
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538732@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270306T103000Z
+DTEND:20270306T123000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo – Inmoporsan C
+ B Algazara´16
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 10\nTodos los partidos: h
+ ttps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-1
+ 6-b#p-538732
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538732
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538742@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270404T080000Z
+DTEND:20270404T100000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB Rincón de La Victoria´
+ 16 Linasson Group – CB El Palo
+LOCATION:Pabellón Rubén Ruzafa\, C/ Oleaje\, nº 1 (Torre de Benagalbón)
+ \, Rincón de la Victoria\, Málaga
+GEO:36.71454;-4.25326
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 12\nPista anexo\nTodos lo
+ s partidos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibask
+ et-femenino-16-b#p-538742
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538742
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538744@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270410T093000Z
+DTEND:20270410T113000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo – CP Mijas Aut
+ os Molière Baloncesto´16
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 13\nTodos los partidos: h
+ ttps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-1
+ 6-b#p-538744
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538744
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538751@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270417T073000Z
+DTEND:20270417T093000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · Minibasket Femenino 17 – 
+ Minibasket Femenino 16
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 14\nTodos los partidos: h
+ ttps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-1
+ 6-b#p-538751
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538751
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538755@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270424T093000Z
+DTEND:20270424T113000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo – CB Salliver 
+ Fuengirola Higuerón Resort Blanco
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 15\nTodos los partidos: h
+ ttps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-1
+ 6-b#p-538755
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538755
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538760@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270509T080000Z
+DTEND:20270509T100000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · Miramar Torremolinos´16 
+ – CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 16\nTodos los partidos: h
+ ttps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-1
+ 6-b#p-538760
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538760
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538766@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270515T093000Z
+DTEND:20270515T113000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · CB El Palo – Framasa Depo
+ rtivo Coín
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 17\nTodos los partidos: h
+ ttps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-1
+ 6-b#p-538766
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538766
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538769@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270522T073000Z
+DTEND:20270522T093000Z
+SUMMARY:Minibasket Femenino 16 · Laura Ruiz · San Agustín – CB El Palo
+LOCATION:Colegio Los Olivos\, Julio Verne\, 8\, Málaga\, Málaga
+GEO:36.73442;-4.46683
+DESCRIPTION:Minibasket 1er Año · Oro · Jornada 18\nTodos los partidos: h
+ ttps://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-1
+ 6-b#p-538769
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16-b#p-538769
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,378 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Infantil Femenino 13 · Álvaro González
+X-WR-CALDESC:Partidos de Infantil Femenino 13 · Álvaro González (CB El P
+ alo)\, temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y re
+ sultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:528339@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261017T093000Z
+DTEND:20261017T113000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo 52-2 CD Est
+ udiantes Baloncesto Nerja
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 1\nVictoria · parciales 32-0\, 13
+ -2\, 7-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-femenino-13-b#p-528339
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-528339
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528343@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261024T073000Z
+DTEND:20261024T093000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · EBG Málaga´13 42-19 
+ CB El Palo
+LOCATION:IES Litoral (PABELLÓN)\, Camino de la Térmica\, 4\, 29004\, Mál
+ aga\, Málaga\, Málaga
+GEO:36.69018;-4.44716
+DESCRIPTION:Infantil · Plata · Jornada 2\nDerrota · parciales 16-12\, 6-
+ 2\, 13-2\, 7-3\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-femenino-13-b#p-528343
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-528343
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528347@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261031T083000Z
+DTEND:20261031T103000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo 53-3 CDC Lo
+ s Olivos
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 3\nVictoria · parciales 35-0\, 18
+ -3\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-femenino-13-b#p-528347
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-528347
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528351@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261108T103000Z
+DTEND:20261108T123000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · Recoletas Salud´14 Ma
+ rbella Basket 57-31 CB El Palo
+LOCATION:Pabellón Bello Horizonte - Carlos Cabezas\, Camino Cristo de los 
+ molinos 24\, 29603\, Marbella\, Marbella\, Málaga
+GEO:36.5129952;-4.858492
+DESCRIPTION:Infantil · Plata · Jornada 4\nDerrota · parciales 10-8\, 14-
+ 3\, 20-13\, 13-7\nTodos los partidos: https://cbelpalo.github.io/?periodo=
+ temporada&equipos=infantil-femenino-13-b#p-528351
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-528351
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528355@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261114T123000Z
+DTEND:20261114T143000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo 53-3 Amaka 
+ Beach Manilva Basket
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 5\nVictoria · parciales 27-3\, 26
+ -0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-femenino-13-b#p-528355
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-528355
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528359@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261124T181500Z
+DTEND:20261124T201500Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo 66-39 Teres
+ ianas
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 6\nVictoria · parciales 18-14\, 1
+ 9-7\, 18-6\, 11-12\nTodos los partidos: https://cbelpalo.github.io/?period
+ o=temporada&equipos=infantil-femenino-13-b#p-528359
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-528359
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528363@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261127T174500Z
+DTEND:20261127T194500Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · Framasa Deportivo Coí
+ n 30-36 CB El Palo
+LOCATION:Polideportivo Municipal Coín\, Calle San Boi s/n\, Coín\, Málag
+ a
+DESCRIPTION:Infantil · Plata · Jornada 7\nVictoria · parciales 7-8\, 2-1
+ 5\, 16-6\, 5-7\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-femenino-13-b#p-528363
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-528363
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537465@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261211T171500Z
+DTEND:20261211T191500Z
+SUMMARY:EN JUEGO · Infantil Femenino 13 · Álvaro González · CB El Palo
+  – MBK Blanco´13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 1\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537465
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537465
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537469@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261220T090000Z
+DTEND:20261220T110000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · San Estanislao de Kost
+ ka – CB El Palo
+LOCATION:Colegio San Estanislao\, C/ Valparaíso s/n\, Málaga\, Málaga
+GEO:36.72307;-4.36084
+DESCRIPTION:Infantil · Plata · Jornada 2\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537469
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537469
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537473@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T083000Z
+DTEND:20270116T103000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo – CB Bena
+ lmádena
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 3\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537473
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537473
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537477@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270123T083000Z
+DTEND:20270123T103000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · Atmoss Lighting Basket
+  Norte – CB El Palo
+LOCATION:IES Sierra Bermeja\, C. Potro de Córdoba\, 4\, Málaga\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 4\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537477
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537477
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537481@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270130T083000Z
+DTEND:20270130T103000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo – Miramar
+  Torremolinos 13-14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 5\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537481
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537481
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537485@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270206T083000Z
+DTEND:20270206T103000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo – Teresia
+ nas
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 6\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537485
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537485
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537489@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270213T100000Z
+DTEND:20270213T120000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · HCA La Unión Club de 
+ Baloncesto – CB El Palo
+LOCATION:Colegio Christian Andersen\, C/ Dulce Chacón 1\, Málaga\, Málag
+ a
+GEO:36.71002;-4.43847
+DESCRIPTION:Infantil · Plata · Jornada 7\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537489
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537489
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537493@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270307T160000Z
+DTEND:20270307T180000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · MBK Blanco´13 – CB 
+ El Palo
+LOCATION:CEIP Félix Revello de Toro (Teatinos)\, C/ Navarro Ledesma\, 168\
+ , Málaga\, Málaga
+GEO:36.72539;-4.47997
+DESCRIPTION:Infantil · Plata · Jornada 8\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537493
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537493
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537497@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270313T083000Z
+DTEND:20270313T103000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo – San Est
+ anislao de Kostka
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 9\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-537497
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537497
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537501@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270403T073000Z
+DTEND:20270403T093000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB Benalmádena – CB
+  El Palo
+LOCATION:Polideportivo Ramón Rico Benalmádena Pueblo - ANEXO\, Polid. Ram
+ ón Rico Benalmádena Pueblo P.2\, Benalmádena\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 10\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-53750
+ 1
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537501
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537505@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270410T073000Z
+DTEND:20270410T093000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo – Atmoss 
+ Lighting Basket Norte
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 11\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-53750
+ 5
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537505
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537509@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270417T103000Z
+DTEND:20270417T123000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · Miramar Torremolinos 1
+ 3-14 – CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 12\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-53750
+ 9
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537509
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537513@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270424T093000Z
+DTEND:20270424T113000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · Teresianas – CB El P
+ alo
+LOCATION:Colegio Teresianas\, C/ Cañadas de los Ingleses\, 4\, Málaga\, M
+ álaga
+GEO:36.72167;-4.40585
+DESCRIPTION:Infantil · Plata · Jornada 13\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-53751
+ 3
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537513
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537517@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270508T073000Z
+DTEND:20270508T093000Z
+SUMMARY:Infantil Femenino 13 · Álvaro González · CB El Palo – HCA La 
+ Unión Club de Baloncesto
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 14\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-b#p-53751
+ 7
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-b#p-537517
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

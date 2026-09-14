@@ -1,0 +1,304 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Infantil Masculino 13-14
+X-WR-CALDESC:Partidos de Infantil Masculino 13-14 (CB El Palo)\, temporada 
+ 2026/27. Se actualiza solo: horarios\, aplazamientos y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:527651@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261017T073000Z
+DTEND:20261017T093000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo 0-51 Lucasa Inmobiliaria TBC
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 1\nDerrota · parciales 0-35\, 0-
+ 6\, 0-0\, 0-10\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-masculino-13-14#p-527651
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-527651
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527653@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261024T093000Z
+DTEND:20261024T113000Z
+SUMMARY:Infantil Masculino 13-14 · Rincón Basket Club '13 Pronto Factory 
+ 69-20 CB El Palo
+LOCATION:Parque Victoria Fitness Center\, Calle Arroyo Totalán\, 34\, Rinc
+ ón de la Victoria\, Málaga
+DESCRIPTION:Infantil · Bronce · Jornada 2\nDerrota · parciales 11-3\, 25
+ -4\, 17-3\, 16-10\nTodos los partidos: https://cbelpalo.github.io/?periodo
+ =temporada&equipos=infantil-masculino-13-14#p-527653
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-527653
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527658@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261031T083000Z
+DTEND:20261031T103000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo 40-53 CB Novaschool Rincón 
+ de La Victoria
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 3\nDerrota · parciales 9-19\, 11
+ -9\, 18-5\, 2-20\nTodos los partidos: https://cbelpalo.github.io/?periodo=
+ temporada&equipos=infantil-masculino-13-14#p-527658
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-527658
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527662@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261108T100000Z
+DTEND:20261108T120000Z
+SUMMARY:Infantil Masculino 13-14 · HCA La Unión Club de Baloncesto 42-30 
+ CB El Palo
+LOCATION:Colegio Christian Andersen\, C/ Dulce Chacón 1\, Málaga\, Málag
+ a
+GEO:36.71002;-4.43847
+DESCRIPTION:Infantil · Bronce · Jornada 4\nDerrota · parciales 9-2\, 7-1
+ 7\, 14-9\, 12-2\nTodos los partidos: https://cbelpalo.github.io/?periodo=t
+ emporada&equipos=infantil-masculino-13-14#p-527662
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-527662
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527665@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261114T083000Z
+DTEND:20261114T103000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo – Mijas Unión Basket´13 
+ Blanco
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 5\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-527
+ 665
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-527665
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527671@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261119T165000Z
+DTEND:20261119T185000Z
+SUMMARY:Infantil Masculino 13-14 · MBK Blanco´13 32-33 CB El Palo
+LOCATION:CEIP Tierno Galván\, Calle de Sófocles\, 1\, Málaga\, Málaga
+DESCRIPTION:Infantil · Bronce · Jornada 6\nVictoria · parciales 12-7\, 2
+ -10\, 2-2\, 9-6\, 2-2\, 5-6\nTodos los partidos: https://cbelpalo.github.i
+ o/?periodo=temporada&equipos=infantil-masculino-13-14#p-527671
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-527671
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527672@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261128T083000Z
+DTEND:20261128T103000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo 10-60 Atmoss Lighting Basket
+  Norte
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 7\nDerrota · parciales 2-12\, 6-
+ 34\, 2-14\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=t
+ emporada&equipos=infantil-masculino-13-14#p-527672
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-527672
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537723@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261212T101500Z
+DTEND:20261212T121500Z
+SUMMARY:Infantil Masculino 13-14 · Maristas Málaga – CB El Palo
+LOCATION:Colegio HH Maristas\, C/Victoria 108\, Málaga\, Málaga
+GEO:36.72613;-4.41372
+DESCRIPTION:Infantil · Bronce · Jornada 1\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 723
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537723
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537728@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T083000Z
+DTEND:20270116T103000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo – Miralux MBK´13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 2\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 728
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537728
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537730@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270123T123000Z
+DTEND:20270123T143000Z
+SUMMARY:Infantil Masculino 13-14 · EBG – CB El Palo
+LOCATION:Pistas exteriores de Los Guindos\, Avda. Gregorio Diego 44\, 29004
+ \, Málaga\, Málaga\, Málaga
+GEO:36.68879;-4.44953
+DESCRIPTION:Infantil · Bronce · Jornada 3\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 730
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537730
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537733@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270206T083000Z
+DTEND:20270206T103000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo – Rincón Basket Club '14 
+ Autocares Valle Niza
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 4\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 733
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537733
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537737@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270213T120000Z
+DTEND:20270213T140000Z
+SUMMARY:Infantil Masculino 13-14 · EB Alhaurín El Grande – CB El Palo
+LOCATION:Polideportivo Municipal Alhaurín el Grande\, Arroyo de la Moraled
+ a s/n\, Alhaurín el Grande\, Málaga
+DESCRIPTION:Infantil · Bronce · Jornada 5\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 737
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537737
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537738@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270306T083000Z
+DTEND:20270306T103000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo – Maristas Málaga
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 6\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 738
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537738
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537743@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270313T093000Z
+DTEND:20270313T113000Z
+SUMMARY:Infantil Masculino 13-14 · Miralux MBK´13 – CB El Palo
+LOCATION:CEIP Félix Revello de Toro (Teatinos)\, C/ Navarro Ledesma\, 168\
+ , Málaga\, Málaga
+GEO:36.72539;-4.47997
+DESCRIPTION:Infantil · Bronce · Jornada 7\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 743
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537743
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537745@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270410T073000Z
+DTEND:20270410T093000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo – EBG
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 8\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 745
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537745
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537748@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270424T100000Z
+DTEND:20270424T120000Z
+SUMMARY:Infantil Masculino 13-14 · Rincón Basket Club '14 Autocares Valle
+  Niza – CB El Palo
+LOCATION:CEIP Gregorio Marañón\, Pº Filipinas\, 2. 29720 La Cala del Mor
+ al\, Rincón de la Victoria\, Málaga
+DESCRIPTION:Infantil · Bronce · Jornada 9\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-537
+ 748
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537748
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537752@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270508T073000Z
+DTEND:20270508T093000Z
+SUMMARY:Infantil Masculino 13-14 · CB El Palo – EB Alhaurín El Grande
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Bronce · Jornada 10\nTodos los partidos: https://c
+ belpalo.github.io/?periodo=temporada&equipos=infantil-masculino-13-14#p-53
+ 7752
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-13-14#p-537752
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

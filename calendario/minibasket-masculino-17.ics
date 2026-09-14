@@ -1,0 +1,279 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Minibasket Masculino 17
+X-WR-CALDESC:Partidos de Minibasket Masculino 17 (CB El Palo)\, temporada 2
+ 026/27. Se actualiza solo: horarios\, aplazamientos y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:529843@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261024T103000Z
+DTEND:20261024T123000Z
+SUMMARY:Minibasket Masculino 17 · Atmoss Lighting Basket Norte 4-45 CB El 
+ Palo
+LOCATION:CEIP Rosa de Gálvez\, Av. Jane Bowles\, 34\, 29011\, Málaga\, M
+ álaga
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 1\nVictoria · par
+ ciales 2-15\, 2-8\, 0-20\, 0-2\, 0-0\, 0-0\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-17#p-5298
+ 43
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-529843
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529850@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261114T083000Z
+DTEND:20261114T103000Z
+SUMMARY:Minibasket Masculino 17 · CB Salliver Fuengirola Higuerón Resort
+ ´17 13-54 CB El Palo
+LOCATION:Colegio Salliver\, Avda. Finlandia\, 4\, Fuengirola\, Málaga
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 3\nVictoria · par
+ ciales 6-9\, 3-17\, 2-12\, 2-16\, 0-0\, 0-0\nTodos los partidos: https://c
+ belpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-17#p-529
+ 850
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-529850
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529848@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261118T172500Z
+DTEND:20261118T192500Z
+SUMMARY:Minibasket Masculino 17 · CB El Palo 52-12 CB Alhaurín de La Torr
+ e´16
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 2\nVictoria · par
+ ciales 19-2\, 16-5\, 17-5\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://c
+ belpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-17#p-529
+ 848
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-529848
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529853@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261121T103000Z
+DTEND:20261121T123000Z
+SUMMARY:Minibasket Masculino 17 · CB El Palo 68-42 Inmoporsan CB Algazara
+ ´16
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 4\nVictoria · par
+ ciales 12-11\, 8-3\, 10-7\, 16-8\, 14-4\, 8-9\nTodos los partidos: https:/
+ /cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-17#p-5
+ 29853
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-529853
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529857@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261128T103000Z
+DTEND:20261128T123000Z
+SUMMARY:Minibasket Masculino 17 · EBG´16 Fundación Unicaja 50-33 CB El P
+ alo
+LOCATION:Pistas exteriores de Los Guindos\, Avda. Gregorio Diego 44\, 29004
+ \, Málaga\, Málaga\, Málaga
+GEO:36.68879;-4.44953
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 5\nDerrota · parc
+ iales 17-5\, 4-7\, 10-0\, 9-8\, 8-2\, 2-11\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-17#p-5298
+ 57
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-529857
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538588@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261216T172000Z
+DTEND:20261216T192000Z
+SUMMARY:Minibasket Masculino 17 · CB El Palo – Academia 675 Blanco
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 1\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538588
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538588
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538591@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T083000Z
+DTEND:20270116T103000Z
+SUMMARY:Minibasket Masculino 17 · Mijas Unión Basket´16 Verde – CB El 
+ Palo
+LOCATION:Pabellón La Cala de Mijas\, Calle Sierra de Baza s/n\, Mijas\, M
+ álaga
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 2\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538591
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538591
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538594@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270123T103000Z
+DTEND:20270123T123000Z
+SUMMARY:Minibasket Masculino 17 · CB El Palo – Recoletas Salud´16t Marb
+ ella Basket
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 3\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538594
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538594
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538597@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270206T103000Z
+DTEND:20270206T123000Z
+SUMMARY:Minibasket Masculino 17 · CB El Palo – Ingeniería Ambiental CAB
+  Estepona ´16
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 4\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538597
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538597
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538600@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270213T120000Z
+DTEND:20270213T140000Z
+SUMMARY:Minibasket Masculino 17 · EDM Teatinos´16 Negro – CB El Palo
+LOCATION:Pistas FAB Teatinos\, Avda. Parménides s/n\, Málaga\, Málaga
+GEO:36.72022;-4.47992
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 5\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538600
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538600
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538603@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270306T113000Z
+DTEND:20270306T133000Z
+SUMMARY:Minibasket Masculino 17 · Academia 675 Blanco – CB El Palo
+LOCATION:Centro Multidisciplinar El Oasis\, C/ José María Garnica\, S/N 2
+ 9140\, Churriana\, Málaga\, Málaga
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 6\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538603
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538603
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538606@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270313T103000Z
+DTEND:20270313T123000Z
+SUMMARY:Minibasket Masculino 17 · CB El Palo – Mijas Unión Basket´16 V
+ erde
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 7\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538606
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538606
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538609@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270403T093000Z
+DTEND:20270403T113000Z
+SUMMARY:Minibasket Masculino 17 · Recoletas Salud´16t Marbella Basket –
+  CB El Palo
+LOCATION:Pabellón Bello Horizonte - Carlos Cabezas\, Camino Cristo de los 
+ molinos 24\, 29603\, Marbella\, Marbella\, Málaga
+GEO:36.5129952;-4.858492
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 8\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538609
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538609
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538612@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270411T091500Z
+DTEND:20270411T111500Z
+SUMMARY:Minibasket Masculino 17 · Ingeniería Ambiental CAB Estepona ´16 
+ – CB El Palo
+LOCATION:Pabellón Cubierto "La Lobilla"\, Camino de los Molinos\, 11 \, Es
+ tepona\, Málaga
+GEO:36.43185;-5.14158
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 9\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-17#p-538612
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538612
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538615@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270424T093000Z
+DTEND:20270424T113000Z
+SUMMARY:Minibasket Masculino 17 · CB El Palo – EDM Teatinos´16 Negro
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket 1er Año · Campeonato · Jornada 10\nTodos los part
+ idos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mas
+ culino-17#p-538615
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-17#p-538615
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

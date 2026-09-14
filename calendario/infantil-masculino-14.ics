@@ -1,0 +1,431 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Infantil Masculino 14 · Quivila
+X-WR-CALDESC:Partidos de Infantil Masculino 14 · Quivila (CB El Palo)\, te
+ mporada 2026/27. Se actualiza solo: horarios\, aplazamientos y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:527705@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261018T080000Z
+DTEND:20261018T100000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Fertinagro CB Torcal´13 47-69 
+ CB El Palo
+LOCATION:Pabellón 15 de julio\, Calle Juan Pablo II\, nº2 \, Antequera\, 
+ Málaga
+DESCRIPTION:Infantil · Oro · Jornada 1\nVictoria · parciales 12-17\, 2-2
+ 6\, 19-12\, 14-14\nTodos los partidos: https://cbelpalo.github.io/?periodo
+ =temporada&equipos=infantil-masculino-14#p-527705
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-527705
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527710@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261024T073000Z
+DTEND:20261024T093000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo 59-8 CB Salliver Fue
+ ngirola Higuerón Resort Celeste
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 2\nVictoria · parciales 27-6\, 20-0
+ \, 12-2\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=tem
+ porada&equipos=infantil-masculino-14#p-527710
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-527710
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527714@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261031T083000Z
+DTEND:20261031T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo 63-12 EBG
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Infantil · Oro · Jornada 3\nPista 1\nVictoria · parciales 25
+ -6\, 28-6\, 10-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?pe
+ riodo=temporada&equipos=infantil-masculino-14#p-527714
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-527714
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527717@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261107T083000Z
+DTEND:20261107T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo 74-47 Recoletas Salu
+ d´13 Marbella Basket
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 4\nVictoria · parciales 13-15\, 18-
+ 9\, 18-19\, 25-4\nTodos los partidos: https://cbelpalo.github.io/?periodo=
+ temporada&equipos=infantil-masculino-14#p-527717
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-527717
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527723@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261114T183000Z
+DTEND:20261114T203000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Inmoporsan CB Algazara´13 73-3
+ 7 CB El Palo
+LOCATION:Pabellón Blas Infante\, AVD. BLAS INFANTE\, S/N\, Alhaurín de la
+  Torre\, Málaga
+GEO:36.65947;-4.56992
+DESCRIPTION:Infantil · Oro · Jornada 5\nPista 1\nDerrota · parciales 25-
+ 6\, 22-6\, 12-17\, 14-8\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=infantil-masculino-14#p-527723
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-527723
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527724@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261122T090000Z
+DTEND:20261122T110000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Rincón Basket Club '13 Health 
+ Sport 34-84 CB El Palo
+LOCATION:CEIP Gregorio Marañón\, Pº Filipinas\, 2. 29720 La Cala del Mor
+ al\, Rincón de la Victoria\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 6\nVictoria · parciales 14-22\, 6-1
+ 9\, 9-22\, 5-21\nTodos los partidos: https://cbelpalo.github.io/?periodo=t
+ emporada&equipos=infantil-masculino-14#p-527724
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-527724
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:527731@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261128T083000Z
+DTEND:20261128T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – CD Málaga Oeste
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 7\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-527731
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-527731
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537522@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Infantil Masculino 14 · Quivila · Inmoporsan CB Algazara´13 73-3
+ 7 CB El Palo (hora por confirmar)
+LOCATION:Pabellón Blas Infante\, AVD. BLAS INFANTE\, S/N\, Alhaurín de la
+  Torre\, Málaga
+GEO:36.65947;-4.56992
+DESCRIPTION:Infantil · Oro · Jornada 1\nPista 1\nDerrota\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-mascul
+ ino-14#p-537522
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537522
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537529@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261212T083000Z
+DTEND:20261212T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – Lucasa Inmobilia
+ ria TBC
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 2\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537529
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537529
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537578@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261213T093000Z
+DTEND:20261213T113000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – CB San Pedro Roj
+ o
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Infantil · Oro · Jornada 3\nPista 1\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-
+ 537578
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537578
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537538@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270109T083000Z
+DTEND:20270109T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – EBG´13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 4\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537538
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537538
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537544@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T110000Z
+DTEND:20270116T130000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Adesa Málaga '13 – CB El Pal
+ o
+LOCATION:Colegio Salesiano San Bartolomé\, C/ Eduardo Domínguez Ávila\, 
+ 19\, Málaga\, Málaga
+GEO:36.73119;-4.42158
+DESCRIPTION:Infantil · Oro · Jornada 5\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537544
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537544
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537547@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270123T083000Z
+DTEND:20270123T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – Teresianas
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 6\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537547
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537547
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537555@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270130T120000Z
+DTEND:20270130T140000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Atmoss Lighting Basket Norte 
+ – CB El Palo
+LOCATION:IES Sierra Bermeja\, C. Potro de Córdoba\, 4\, Málaga\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 7\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537555
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537555
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537556@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270206T083000Z
+DTEND:20270206T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Infantil Masculino 13 – Infan
+ til Masculino 14
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 8\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537556
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537556
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537565@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270213T083000Z
+DTEND:20270213T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – CD Gamarra El Pi
+ nsapo
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 9\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537565
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537565
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537567@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270306T083000Z
+DTEND:20270306T103000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – Inmoporsan CB Al
+ gazara´13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 10\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537567
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537567
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537574@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270313T103000Z
+DTEND:20270313T123000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Lucasa Inmobiliaria TBC – CB 
+ El Palo
+LOCATION:Pabellón Paco Aguilar\, C. Verano\, 16\, 29700 Vélez-Málaga\, M
+ álaga\, Vélez-Málaga\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 11\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537574
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537574
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537533@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270403T073000Z
+DTEND:20270403T093000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB San Pedro Rojo – CB El Pal
+ o
+LOCATION:Pabellón Sergio Scariolo\, C/ Lyon 1\, San Pedro de Alcántara\, 
+ Málaga
+DESCRIPTION:Infantil · Oro · Jornada 12\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537533
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537533
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537583@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270410T093000Z
+DTEND:20270410T113000Z
+SUMMARY:Infantil Masculino 14 · Quivila · EBG´13 – CB El Palo
+LOCATION:IES Emilio Prados\, C. Luis Barahona de Soto\, 16\, Carretera de C
+ ádiz\, 29004 Málaga\, Málaga\, Málaga
+DESCRIPTION:Infantil · Oro · Jornada 13\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537583
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537583
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537589@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270417T073000Z
+DTEND:20270417T093000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – Adesa Málaga '1
+ 3
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 14\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537589
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537589
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537592@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270424T093000Z
+DTEND:20270424T113000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Teresianas – CB El Palo
+LOCATION:Colegio Teresianas\, C/ Cañadas de los Ingleses\, 4\, Málaga\, M
+ álaga
+GEO:36.72167;-4.40585
+DESCRIPTION:Infantil · Oro · Jornada 15\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537592
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537592
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537600@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270508T073000Z
+DTEND:20270508T093000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CB El Palo – Atmoss Lighting 
+ Basket Norte
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 16\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537600
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537600
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537601@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270515T073000Z
+DTEND:20270515T093000Z
+SUMMARY:Infantil Masculino 14 · Quivila · Infantil Masculino 14 – Infan
+ til Masculino 13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Oro · Jornada 17\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537601
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537601
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537610@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270521T150000Z
+DTEND:20270521T170000Z
+SUMMARY:Infantil Masculino 14 · Quivila · CD Gamarra El Pinsapo – CB El
+  Palo
+LOCATION:Colegio Gamarra\, C/Doctor Lazárraga 14\, Málaga\, Málaga
+GEO:36.72375;-4.44095
+DESCRIPTION:Infantil · Oro · Jornada 18\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=infantil-masculino-14#p-537610
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-masculin
+ o-14#p-537610
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

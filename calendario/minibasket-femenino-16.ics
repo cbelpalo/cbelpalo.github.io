@@ -1,0 +1,250 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Minibasket Femenino 16 · Anita Muñoz
+X-WR-CALDESC:Partidos de Minibasket Femenino 16 · Anita Muñoz (CB El Palo
+ )\, temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y resul
+ tados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:529319@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261025T090000Z
+DTEND:20261025T110000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · Rincón de Nelly Manilva 
+ Basket´15 2-42 CB El Palo
+LOCATION:Pabellón Las Viñas\, Arrabal Estadio Municipal\, 2\, 29691 Manil
+ va\, Málaga\, Manilva\, Málaga
+GEO:36.37752;-5.25409
+DESCRIPTION:Minibasket · Oro · Jornada 3\nVictoria · parciales 0-22\, 2-
+ 18\, 0-2\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=minibasket-femenino-16#p-529319
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-529319
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529317@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261107T123000Z
+DTEND:20261107T143000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · CB El Palo 47-7 Miramar T
+ orremolinos '15
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 2\nVictoria · parciales 19-0\, 10
+ -4\, 18-3\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.i
+ o/?periodo=temporada&equipos=minibasket-femenino-16#p-529317
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-529317
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529322@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261121T123000Z
+DTEND:20261121T143000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · CB El Palo 50-10 Bonifaci
+ o Solís CAB Estepona 2016
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 4\nVictoria · parciales 17-5\, 17
+ -5\, 8-0\, 8-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=minibasket-femenino-16#p-529322
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-529322
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529326@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261127T183000Z
+DTEND:20261127T203000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · EBG Málaga´15 Fundació
+ n Unicaja 41-1 CB El Palo
+LOCATION:CEIP Clara Campoamor\, Avenida Alicia de Larrocha\, 2\, Málaga\, 
+ Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 5\nDerrota · parciales 23-1\, 18-
+ 0\, 0-0\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io/
+ ?periodo=temporada&equipos=minibasket-femenino-16#p-529326
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-529326
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538258@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20261212T083000Z
+DTEND:20261212T103000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · CB Salliver Fuengirola Hi
+ guerón Resort Azul – CB El Palo
+LOCATION:Colegio Salliver\, Avda. Finlandia\, 4\, Fuengirola\, Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 1\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538258
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538258
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538261@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270116T123000Z
+DTEND:20270116T143000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · CB El Palo – EDM Teatin
+ os´15 Negro
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 2\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538261
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538261
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538265@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270123T103000Z
+DTEND:20270123T123000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · San Estanislao de Kostka 
+ – CB El Palo
+LOCATION:Colegio San Estanislao\, C/ Valparaíso s/n\, Málaga\, Málaga
+GEO:36.72307;-4.36084
+DESCRIPTION:Minibasket · Oro · Jornada 3\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538265
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538265
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538266@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270206T120000Z
+DTEND:20270206T140000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · La Sorrentina Torrebasket
+  – CB El Palo
+LOCATION:Pabellón Paco Aguilar\, C. Verano\, 16\, 29700 Vélez-Málaga\, M
+ álaga\, Vélez-Málaga\, Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 4\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538266
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538266
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538271@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270213T123000Z
+DTEND:20270213T143000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · CB El Palo – EDFV Obisp
+ o San Patricio
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 5\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538271
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538271
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538273@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270306T123000Z
+DTEND:20270306T143000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · CB El Palo – CB Sallive
+ r Fuengirola Higuerón Resort Azul
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 6\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538273
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538273
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538276@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270314T090000Z
+DTEND:20270314T110000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · EDM Teatinos´15 Negro 
+ – CB El Palo
+LOCATION:Pistas FAB Teatinos\, Avda. Parménides s/n\, Málaga\, Málaga
+GEO:36.72022;-4.47992
+DESCRIPTION:Minibasket · Oro · Jornada 7\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538276
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538276
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538280@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270403T113000Z
+DTEND:20270403T133000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · CB El Palo – San Estani
+ slao de Kostka
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 8\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538280
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538280
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538281@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270410T113000Z
+DTEND:20270410T133000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · CB El Palo – La Sorrent
+ ina Torrebasket
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 9\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-538281
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538281
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538286@cbelpalo
+DTSTAMP:20261211T171622Z
+DTSTART:20270424T080000Z
+DTEND:20270424T100000Z
+SUMMARY:Minibasket Femenino 16 · Anita Muñoz · EDFV Obispo San Patricio 
+ – CB El Palo
+LOCATION:Colegio Padre Jacobo\, Calle Guadalaviar\, 1\, Málaga\, Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 10\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-femenino-16#p-53828
+ 6
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-femeni
+ no-16#p-538286
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
