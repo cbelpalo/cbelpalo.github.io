@@ -1,0 +1,693 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Equipos 3x3
+X-WR-CALDESC:Partidos de Equipos 3x3 (CB El Palo)\, temporada 2026/27. Se a
+ ctualiza solo: horarios\, aplazamientos y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:539642@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T084500Z
+DTEND:20261223T104500Z
+SUMMARY:Equipos 3x3 · Inmoporsan CB Algazara 3-12 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Femenino · Final · Jornada 1\nVictori
+ a · parciales 3-12\nTodos los partidos: https://cbelpalo.github.io/?perio
+ do=temporada&equipos=equipos-3x3#p-539642
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 642
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539660@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T084500Z
+DTEND:20261223T104500Z
+SUMMARY:Equipos 3x3 · CP Mijas Autos Moliére Baloncesto 12-14 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Final · Jornada 1\nVictor
+ ia · parciales 12-12\, 0-2\nTodos los partidos: https://cbelpalo.github.i
+ o/?periodo=temporada&equipos=equipos-3x3#p-539660
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 660
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539628@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T090000Z
+DTEND:20261223T110000Z
+SUMMARY:Equipos 3x3 · CAB Estepona 2 6-5 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Femenino · Fase Grupos · Jornada 1\nD
+ errota · parciales 6-5\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=equipos-3x3#p-539628
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 628
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539690@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T090000Z
+DTEND:20261223T110000Z
+SUMMARY:Equipos 3x3 · CB El Palo 8-10 Torrebasket´12
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Fase Grupos · Jornada 1\n
+ Derrota · parciales 8-10\nTodos los partidos: https://cbelpalo.github.io/
+ ?periodo=temporada&equipos=equipos-3x3#p-539690
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 690
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539643@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T091500Z
+DTEND:20261223T111500Z
+SUMMARY:Equipos 3x3 · EBG Málaga Tecnocasa 3X3 2-8 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Femenino · Final · Jornada 2\nVictori
+ a · parciales 2-8\nTodos los partidos: https://cbelpalo.github.io/?period
+ o=temporada&equipos=equipos-3x3#p-539643
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 643
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539661@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T091500Z
+DTEND:20261223T111500Z
+SUMMARY:Equipos 3x3 · Torrebasket Axarquía 3-21 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Final · Jornada 2\nVictor
+ ia · parciales 3-21\nTodos los partidos: https://cbelpalo.github.io/?peri
+ odo=temporada&equipos=equipos-3x3#p-539661
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 661
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539692@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T093000Z
+DTEND:20261223T113000Z
+SUMMARY:Equipos 3x3 · CB San Pedro Rojo 6-8 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Fase Grupos · Jornada 2\n
+ Victoria · parciales 6-8\nTodos los partidos: https://cbelpalo.github.io/
+ ?periodo=temporada&equipos=equipos-3x3#p-539692
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 692
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539646@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T094500Z
+DTEND:20261223T114500Z
+SUMMARY:Equipos 3x3 · CB El Palo 11-6 CB Salliver Fuengirola Azul
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Femenino · Final · Jornada 3\nVictori
+ a · parciales 11-6\nTodos los partidos: https://cbelpalo.github.io/?perio
+ do=temporada&equipos=equipos-3x3#p-539646
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 646
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539664@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T094500Z
+DTEND:20261223T114500Z
+SUMMARY:Equipos 3x3 · CB El Palo 11-5 Recoletas Salud Marbella Basket Turq
+ uesa
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Final · Jornada 3\nVictor
+ ia · parciales 11-5\nTodos los partidos: https://cbelpalo.github.io/?peri
+ odo=temporada&equipos=equipos-3x3#p-539664
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 664
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539632@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T100000Z
+DTEND:20261223T120000Z
+SUMMARY:Equipos 3x3 · CB El Palo 9-5 Rincón Basket Club 1
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Femenino · Fase Grupos · Jornada 3\nV
+ ictoria · parciales 9-5\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=equipos-3x3#p-539632
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 632
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539693@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T100000Z
+DTEND:20261223T120000Z
+SUMMARY:Equipos 3x3 · CB El Palo 10-3 CB Alhaurín de La Torre Blanco
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Fase Grupos · Jornada 3\n
+ Victoria · parciales 10-3\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=equipos-3x3#p-539693
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 693
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539477@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T101500Z
+DTEND:20261223T121500Z
+SUMMARY:Equipos 3x3 · CB Alhaurín de La Torre Blanco 3-12 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Femenino · 3er/4º Puesto · Jornada 1
+ \nVictoria · parciales 3-12\nTodos los partidos: https://cbelpalo.github.
+ io/?periodo=temporada&equipos=equipos-3x3#p-539477
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 477
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539540@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T101500Z
+DTEND:20261223T121500Z
+SUMMARY:Equipos 3x3 · CB Novaschool Amarillo Rincón de La Victoria 8-18 C
+ B El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Masculino · 1/4 Final · Jornada 1\nVi
+ ctoria · parciales 8-18\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=equipos-3x3#p-539540
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 540
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539498@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T103000Z
+DTEND:20261223T123000Z
+SUMMARY:Equipos 3x3 · CB El Palo 9-10 Torrebasket Azul
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Femenino · 1/4 Final · Jornada 1\nDer
+ rota · parciales 9-10\nTodos los partidos: https://cbelpalo.github.io/?pe
+ riodo=temporada&equipos=equipos-3x3#p-539498
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 498
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539720@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T103000Z
+DTEND:20261223T123000Z
+SUMMARY:Equipos 3x3 · CB Salliver Fuengirola Higuerón Resort Blanco 4-6 C
+ B El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Masculino · Final · Jornada 1\nVictor
+ ia · parciales 4-4\, 0-2\nTodos los partidos: https://cbelpalo.github.io/
+ ?periodo=temporada&equipos=equipos-3x3#p-539720
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 720
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539732@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T103000Z
+DTEND:20261223T123000Z
+SUMMARY:Equipos 3x3 · Mijas Unión Basket Blanco 1-10 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Masculino · Fase Grupos · Jornada 1\n
+ Victoria · parciales 1-10\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=equipos-3x3#p-539732
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 732
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539853@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T104500Z
+DTEND:20261223T124500Z
+SUMMARY:Equipos 3x3 · CB El Palo 10-7 Torrebasket´12
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Final · Jornada 1\nVictor
+ ia · parciales 10-7\nTodos los partidos: https://cbelpalo.github.io/?peri
+ odo=temporada&equipos=equipos-3x3#p-539853
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 853
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539571@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T110500Z
+DTEND:20261223T130500Z
+SUMMARY:Equipos 3x3 · CB El Palo 13-12 CB Salliver Fuengirola Higuerón Re
+ sort Blanco
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Masculino · Fase Grupos · Jornada 2\n
+ Victoria · parciales 13-12\nTodos los partidos: https://cbelpalo.github.i
+ o/?periodo=temporada&equipos=equipos-3x3#p-539571
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 571
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539756@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T110500Z
+DTEND:20261223T130500Z
+SUMMARY:Equipos 3x3 · EBG Málaga Bauhaus 3X3 4-9 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Femenino · 1/4 Final · Jornada 1\nVic
+ toria · parciales 4-9\nTodos los partidos: https://cbelpalo.github.io/?pe
+ riodo=temporada&equipos=equipos-3x3#p-539756
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 756
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539762@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T110500Z
+DTEND:20261223T130500Z
+SUMMARY:Equipos 3x3 · MBK 2 5-12 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Femenino · 1/4 Final · Jornada 1\nVic
+ toria · parciales 5-12\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=equipos-3x3#p-539762
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 762
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539861@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T110500Z
+DTEND:20261223T130500Z
+SUMMARY:Equipos 3x3 · Colegio El Pinar 4-10 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Femenino · Final · Jornada 1\nVictori
+ a · parciales 4-10\nTodos los partidos: https://cbelpalo.github.io/?perio
+ do=temporada&equipos=equipos-3x3#p-539861
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 861
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539500@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T112000Z
+DTEND:20261223T132000Z
+SUMMARY:Equipos 3x3 · CB Benalmádena "A" 2-7 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Femenino · 1/4 Final · Jornada 2\nVic
+ toria · parciales 2-7\nTodos los partidos: https://cbelpalo.github.io/?pe
+ riodo=temporada&equipos=equipos-3x3#p-539500
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 500
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539856@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T112000Z
+DTEND:20261223T132000Z
+SUMMARY:Equipos 3x3 · CB El Palo 9-5 CB Novaschool Azul Rincón de La Vict
+ oria
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Final · Jornada 1\nVictor
+ ia · parciales 9-5\nTodos los partidos: https://cbelpalo.github.io/?perio
+ do=temporada&equipos=equipos-3x3#p-539856
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 856
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539544@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T113500Z
+DTEND:20261223T133500Z
+SUMMARY:Equipos 3x3 · CB El Palo 14-2 Mijas Unión Basket Azul
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Masculino · 1/4 Final · Jornada 3\nVi
+ ctoria · parciales 14-2\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=equipos-3x3#p-539544
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 544
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539573@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T113500Z
+DTEND:20261223T133500Z
+SUMMARY:Equipos 3x3 · Unicaja 14-12 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Masculino · Fase Grupos · Jornada 3\n
+ Derrota · parciales 14-12\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=equipos-3x3#p-539573
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 573
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539864@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T113500Z
+DTEND:20261223T133500Z
+SUMMARY:Equipos 3x3 · CB El Palo 5-2 CD La Goleta 12-13
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Femenino · Final · Jornada 1\nVictori
+ a · parciales 5-2\nTodos los partidos: https://cbelpalo.github.io/?period
+ o=temporada&equipos=equipos-3x3#p-539864
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 864
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539481@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T115000Z
+DTEND:20261223T135000Z
+SUMMARY:Equipos 3x3 · CB El Palo 15-13 EBG Málaga Tecnocasa 3X3
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Femenino · 3er/4º Puesto · Jornada 3
+ \nVictoria · parciales 13-13\, 2-0\nTodos los partidos: https://cbelpalo.
+ github.io/?periodo=temporada&equipos=equipos-3x3#p-539481
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 481
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539858@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T115000Z
+DTEND:20261223T135000Z
+SUMMARY:Equipos 3x3 · EBG Málaga Tecnocasa 3X3 8-11 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Masculino · Final · Jornada 1\nVictor
+ ia · parciales 8-11\nTodos los partidos: https://cbelpalo.github.io/?peri
+ odo=temporada&equipos=equipos-3x3#p-539858
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 858
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539866@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T121000Z
+DTEND:20261223T141000Z
+SUMMARY:Equipos 3x3 · Unicaja 7-13 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U15 Femenino · Final · Jornada 1\nVictori
+ a · parciales 7-13\nTodos los partidos: https://cbelpalo.github.io/?perio
+ do=temporada&equipos=equipos-3x3#p-539866
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 866
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539876@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T121000Z
+DTEND:20261223T141000Z
+SUMMARY:Equipos 3x3 · CB El Palo 13-17 MBK 1
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Masculino · 1/4 Final · Jornada 1\nDe
+ rrota · parciales 13-17\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=equipos-3x3#p-539876
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 876
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539724@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T122500Z
+DTEND:20261223T142500Z
+SUMMARY:Equipos 3x3 · CB El Palo 13-3 CB Alhaurín de La Torre Azul
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Masculino · Final · Jornada 3\nVictor
+ ia · parciales 13-3\nTodos los partidos: https://cbelpalo.github.io/?peri
+ odo=temporada&equipos=equipos-3x3#p-539724
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 724
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539736@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T122500Z
+DTEND:20261223T142500Z
+SUMMARY:Equipos 3x3 · CB El Palo 6-8 CB Benalmádena "A"
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Masculino · Fase Grupos · Jornada 3\n
+ Derrota · parciales 6-8\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=equipos-3x3#p-539736
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 736
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539760@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T124500Z
+DTEND:20261223T144500Z
+SUMMARY:Equipos 3x3 · CB El Palo 4-6 MBK 1
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Femenino · 1/4 Final · Jornada 3\nDer
+ rota · parciales 4-6\nTodos los partidos: https://cbelpalo.github.io/?per
+ iodo=temporada&equipos=equipos-3x3#p-539760
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 760
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539766@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T124500Z
+DTEND:20261223T144500Z
+SUMMARY:Equipos 3x3 · CB El Palo 11-3 CB Salliver Fuengirola Higuerón Res
+ ort Azul
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Femenino · 1/4 Final · Jornada 3\nVic
+ toria · parciales 11-3\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=equipos-3x3#p-539766
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 766
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539867@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T124500Z
+DTEND:20261223T144500Z
+SUMMARY:Equipos 3x3 · CB El Palo Fundación Unicaja U17 13-8 CB El Palo La
+  Fábrica de Málaga U17
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Femenino · 1/4 Final · Jornada 1\nTod
+ os los partidos: https://cbelpalo.github.io/?periodo=temporada&equipos=equ
+ ipos-3x3#p-539867
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 867
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539892@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T130000Z
+DTEND:20261223T150000Z
+SUMMARY:Equipos 3x3 · CB El Palo 12-0 MBK 2
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Masculino · Final · Jornada 1\nVictor
+ ia · parciales 12-0\nTodos los partidos: https://cbelpalo.github.io/?peri
+ odo=temporada&equipos=equipos-3x3#p-539892
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 892
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539871@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T131500Z
+DTEND:20261223T151500Z
+SUMMARY:Equipos 3x3 · CB El Palo 2-14 CAB Estepona´11
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Femenino · 3er/4º Puesto · Jornada 1
+ \nDerrota · parciales 2-14\nTodos los partidos: https://cbelpalo.github.i
+ o/?periodo=temporada&equipos=equipos-3x3#p-539871
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 871
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539883@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T131500Z
+DTEND:20261223T151500Z
+SUMMARY:Equipos 3x3 · CAB Estepona 1 10-3 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Femenino · 1/4 Final · Jornada 1\nDer
+ rota · parciales 10-3\nTodos los partidos: https://cbelpalo.github.io/?pe
+ riodo=temporada&equipos=equipos-3x3#p-539883
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 883
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539886@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T131500Z
+DTEND:20261223T151500Z
+SUMMARY:Equipos 3x3 · CB El Palo 5-6 Recoletas Salud Marbella Basket Negro
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Femenino · 1/4 Final · Jornada 1\nDer
+ rota · parciales 5-6\nTodos los partidos: https://cbelpalo.github.io/?per
+ iodo=temporada&equipos=equipos-3x3#p-539886
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 886
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539895@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T133000Z
+DTEND:20261223T153000Z
+SUMMARY:Equipos 3x3 · Inmoporsan CB Algazara Rojo 3-11 CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Masculino · Final · Jornada 1\nVictor
+ ia · parciales 3-11\nTodos los partidos: https://cbelpalo.github.io/?peri
+ odo=temporada&equipos=equipos-3x3#p-539895
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 895
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539873@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T134500Z
+DTEND:20261223T154500Z
+SUMMARY:Equipos 3x3 · CB El Palo 10-7 CD Lourdes
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U17 Femenino · 3er/4º Puesto · Jornada 1
+ \nVictoria · parciales 10-7\nTodos los partidos: https://cbelpalo.github.
+ io/?periodo=temporada&equipos=equipos-3x3#p-539873
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 873
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:539898@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261223T134500Z
+DTEND:20261223T154500Z
+SUMMARY:Equipos 3x3 · CB El Palo 5-14 EBG Málaga Bauhaus 3X3
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cto. Provincial 3X3 U13 Masculino · Final · Jornada 1\nDerrot
+ a · parciales 5-14\nTodos los partidos: https://cbelpalo.github.io/?perio
+ do=temporada&equipos=equipos-3x3#p-539898
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=equipos-3x3#p-539
+ 898
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

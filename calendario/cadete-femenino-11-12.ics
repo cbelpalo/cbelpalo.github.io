@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Cadete Femenino 11-12
+X-WR-CALDESC:Partidos de Cadete Femenino 11-12 (CB El Palo)\, temporada 202
+ 6/27. Se actualiza solo: horarios\, aplazamientos y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:525755@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261017T103000Z
+DTEND:20261017T123000Z
+SUMMARY:Cadete Femenino 11-12 · CB Ciudad de Melilla 27-46 CB El Palo
+LOCATION:Pistas Pepe Román (Girón) - CB Ciudad de Melilla\, Calle Guadiar
+ o 10\, 29003 \, Málaga\, Málaga
+DESCRIPTION:Cadete · Oro · Jornada 1\nVictoria · parciales 7-19\, 12-9\,
+  5-12\, 3-6\nTodos los partidos: https://cbelpalo.github.io/?periodo=tempo
+ rada&equipos=cadete-femenino-11-12#p-525755
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-525755
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525758@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261024T093000Z
+DTEND:20261024T113000Z
+SUMMARY:Cadete Femenino 11-12 · CB El Palo 64-34 MBK Blanco´11
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Cadete · Oro · Jornada 2\nVictoria · parciales 12-5\, 11-3\,
+  19-19\, 22-7\nTodos los partidos: https://cbelpalo.github.io/?periodo=tem
+ porada&equipos=cadete-femenino-11-12#p-525758
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-525758
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525764@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261108T083000Z
+DTEND:20261108T103000Z
+SUMMARY:Cadete Femenino 11-12 · CDC Los Olivos 57-43 CB El Palo
+LOCATION:Colegio Los Olivos\, Julio Verne\, 8\, Málaga\, Málaga
+GEO:36.73442;-4.46683
+DESCRIPTION:Cadete · Oro · Jornada 3\nDerrota · parciales 8-6\, 20-12\, 
+ 20-15\, 9-10\nTodos los partidos: https://cbelpalo.github.io/?periodo=temp
+ orada&equipos=cadete-femenino-11-12#p-525764
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-525764
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525772@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261128T103000Z
+DTEND:20261128T123000Z
+SUMMARY:Cadete Femenino 11-12 · CB El Palo 31-62 Recoletas Salud´11 Marbe
+ lla Basket
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Cadete · Oro · Jornada 5\nDerrota · parciales 5-21\, 8-21\, 
+ 6-8\, 12-12\nTodos los partidos: https://cbelpalo.github.io/?periodo=tempo
+ rada&equipos=cadete-femenino-11-12#p-525772
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-525772
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525779@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261216T183000Z
+DTEND:20261216T203000Z
+SUMMARY:Cadete Femenino 11-12 · CB El Palo 37-34 Cuore CB Alhaurín de La 
+ Torre
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Cadete · Oro · Jornada 7\nVictoria · parciales 11-8\, 4-11\,
+  5-4\, 17-11\nTodos los partidos: https://cbelpalo.github.io/?periodo=temp
+ orada&equipos=cadete-femenino-11-12#p-525779
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-525779
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525774@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20261219T153000Z
+DTEND:20261219T173000Z
+SUMMARY:Cadete Femenino 11-12 · CB San Pedro 11/12 37-45 CB El Palo
+LOCATION:Pabellón Sergio Scariolo\, C/ Lyon 1\, San Pedro de Alcántara\, 
+ Málaga
+DESCRIPTION:Cadete · Oro · Jornada 6\nVictoria · parciales 6-14\, 6-12\,
+  7-9\, 18-10\nTodos los partidos: https://cbelpalo.github.io/?periodo=temp
+ orada&equipos=cadete-femenino-11-12#p-525774
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-525774
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540375@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270117T180000Z
+DTEND:20270117T200000Z
+SUMMARY:Cadete Femenino 11-12 · Recoletas Salud´11 Marbella Basket – CB
+  El Palo
+LOCATION:Pabellón Bello Horizonte - Carlos Cabezas\, Camino Cristo de los 
+ molinos 24\, 29603\, Marbella\, Marbella\, Málaga
+GEO:36.5129952;-4.858492
+DESCRIPTION:Cadete · Oro · Jornada 1\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540375
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540375
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540380@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270123T103000Z
+DTEND:20270123T123000Z
+SUMMARY:Cadete Femenino 11-12 · Cadete Femenino 11-12 – Cadete Femenino 
+ 12
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Cadete · Oro · Jornada 2\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540380
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540380
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540382@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270130T120000Z
+DTEND:20270130T140000Z
+SUMMARY:Cadete Femenino 11-12 · HCA La Unión Club de Baloncesto – CB El
+  Palo
+LOCATION:Colegio Christian Andersen\, C/ Dulce Chacón 1\, Málaga\, Málag
+ a
+GEO:36.71002;-4.43847
+DESCRIPTION:Cadete · Oro · Jornada 3\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540382
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540382
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540385@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270206T103000Z
+DTEND:20270206T123000Z
+SUMMARY:Cadete Femenino 11-12 · CB El Palo – AD Asunción Málaga "A"
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Cadete · Oro · Jornada 4\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540385
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540385
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540389@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270213T160000Z
+DTEND:20270213T180000Z
+SUMMARY:Cadete Femenino 11-12 · Miramar Torremolinos'11 – CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cadete · Oro · Jornada 5\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540389
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540389
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540390@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270306T103000Z
+DTEND:20270306T123000Z
+SUMMARY:Cadete Femenino 11-12 · CB El Palo – Recoletas Salud´11 Marbell
+ a Basket
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Cadete · Oro · Jornada 6\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540390
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540390
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540395@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270313T083000Z
+DTEND:20270313T103000Z
+SUMMARY:Cadete Femenino 11-12 · Cadete Femenino 12 – Cadete Femenino 11-
+ 12
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Oro · Jornada 7\nPista 3\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-54
+ 0395
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540395
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540397@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270403T093000Z
+DTEND:20270403T113000Z
+SUMMARY:Cadete Femenino 11-12 · CB El Palo – HCA La Unión Club de Balon
+ cesto
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Cadete · Oro · Jornada 8\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540397
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540397
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540400@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270409T164500Z
+DTEND:20270409T184500Z
+SUMMARY:Cadete Femenino 11-12 · AD Asunción Málaga "A" – CB El Palo
+LOCATION:Colegio La Asunción\, C/ Manuel del Palacio 15\, Málaga\, Málag
+ a
+GEO:36.72522;-4.37046
+DESCRIPTION:Cadete · Oro · Jornada 9\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540400
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540400
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540404@cbelpalo
+DTSTAMP:20261226T154644Z
+DTSTART:20270424T093000Z
+DTEND:20270424T113000Z
+SUMMARY:Cadete Femenino 11-12 · CB El Palo – Miramar Torremolinos'11
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Cadete · Oro · Jornada 10\nTodos los partidos: https://cbelpa
+ lo.github.io/?periodo=temporada&equipos=cadete-femenino-11-12#p-540404
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-femenino-1
+ 1-12#p-540404
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
