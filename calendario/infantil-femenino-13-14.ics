@@ -1,0 +1,368 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Infantil Femenino 13-14
+X-WR-CALDESC:Partidos de Infantil Femenino 13-14 (CB El Palo)\, temporada 2
+ 026/27. Se actualiza solo: horarios\, aplazamientos y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:528260@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261024T080000Z
+DTEND:20261024T100000Z
+SUMMARY:Infantil Femenino 13-14 · CB Cártama 23-38 CB El Palo
+LOCATION:Ciudad Deportiva Cártama\, C/ La Feria s/n\, Cártama\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 2\nVictoria · parciales 8-8\, 2-6
+ \, 2-16\, 11-8\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-femenino-13-14#p-528260
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-528260
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528265@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261031T083000Z
+DTEND:20261031T103000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo 38-45 MBK Blanco´13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 3\nDerrota · parciales 9-13\, 10-
+ 5\, 9-13\, 10-14\nTodos los partidos: https://cbelpalo.github.io/?periodo=
+ temporada&equipos=infantil-femenino-13-14#p-528265
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-528265
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528269@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261106T173000Z
+DTEND:20261106T193000Z
+SUMMARY:Infantil Femenino 13-14 · CB Torrox El Morche ACJ Seguros 19-54 CB
+  El Palo
+LOCATION:CEIP El Morche\, Plaza de la Marina\, 29793 El Morche\, Torrox\, M
+ álaga
+DESCRIPTION:Infantil · Plata · Jornada 4\nVictoria · parciales 4-16\, 3-
+ 14\, 5-18\, 7-6\nTodos los partidos: https://cbelpalo.github.io/?periodo=t
+ emporada&equipos=infantil-femenino-13-14#p-528269
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-528269
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528258@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261107T123000Z
+DTEND:20261107T143000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo 2-52 CB San Pedro
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 1\nDerrota · parciales 2-25\, 0-1
+ 6\, 0-11\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=infantil-femenino-13-14#p-528258
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-528258
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528272@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261114T083000Z
+DTEND:20261114T103000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo 30-53 CP Mijas Autos Moliére
+  Baloncesto
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 5\nDerrota · parciales 6-13\, 6-2
+ 2\, 8-8\, 10-10\nTodos los partidos: https://cbelpalo.github.io/?periodo=t
+ emporada&equipos=infantil-femenino-13-14#p-528272
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-528272
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528278@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261121T083000Z
+DTEND:20261121T103000Z
+SUMMARY:Infantil Femenino 13-14 · Atmoss Lighting Basket Norte 76-25 CB El
+  Palo
+LOCATION:IES Sierra Bermeja\, C. Potro de Córdoba\, 4\, Málaga\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 6\nDerrota · parciales 21-8\, 13-
+ 12\, 30-3\, 12-2\nTodos los partidos: https://cbelpalo.github.io/?periodo=
+ temporada&equipos=infantil-femenino-13-14#p-528278
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-528278
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:528279@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261128T083000Z
+DTEND:20261128T103000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo 18-68 CB Novaschool Rincón d
+ e La Victoria
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 7\nDerrota · parciales 4-22\, 4-1
+ 7\, 10-29\, 0-0\nTodos los partidos: https://cbelpalo.github.io/?periodo=t
+ emporada&equipos=infantil-femenino-13-14#p-528279
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-528279
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537412@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261213T093000Z
+DTEND:20261213T113000Z
+SUMMARY:Infantil Femenino 13-14 · CD Estudiantes Baloncesto Nerja – CB E
+ l Palo
+LOCATION:Pabellón Municipal de Nerja\, C/ Saturno s/n\, Nerja\, Málaga
+GEO:36.7554;-3.87474
+DESCRIPTION:Infantil · Plata · Jornada 1\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53741
+ 2
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537412
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537413@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261219T083000Z
+DTEND:20261219T103000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo – CB Ciudad de Melilla
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 2\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53741
+ 3
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537413
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537420@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270116T083000Z
+DTEND:20270116T103000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo – Pescados Leto CD Gamarra
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 3\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53742
+ 0
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537420
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537422@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270123T101500Z
+DTEND:20270123T121500Z
+SUMMARY:Infantil Femenino 13-14 · CB Rincón de La Victoria Caro y Manu 
+ – CB El Palo
+LOCATION:IES Puerta Axarquía\, P.º Filipinas\, 2\, 29720 La Cala del Mora
+ l\, Málaga\, Rincón de la Victoria\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 4\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53742
+ 2
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537422
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537427@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270130T083000Z
+DTEND:20270130T103000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo – MBK Celeste´13
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 5\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53742
+ 7
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537427
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537431@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270207T103000Z
+DTEND:20270207T123000Z
+SUMMARY:Infantil Femenino 13-14 · CP Mijas Autos Moliére Baloncesto – C
+ B El Palo
+LOCATION:Ciudad deportiva Regino Hernández de Las Lagunas\, Camino del Alb
+ ero 14\, Mijas\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 6\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53743
+ 1
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537431
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537434@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270213T083000Z
+DTEND:20270213T103000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo – Framasa Deportivo Coín
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 7\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53743
+ 4
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537434
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537440@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270306T083000Z
+DTEND:20270306T103000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo – CD Estudiantes Baloncesto
+  Nerja
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 8\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53744
+ 0
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537440
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537441@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270313T093000Z
+DTEND:20270313T113000Z
+SUMMARY:Infantil Femenino 13-14 · CB Ciudad de Melilla – CB El Palo
+LOCATION:Pistas Pepe Román (Girón) - CB Ciudad de Melilla\, Calle Guadiar
+ o 10\, 29003 \, Málaga\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 9\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-53744
+ 1
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537441
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537448@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270402T153000Z
+DTEND:20270402T173000Z
+SUMMARY:Infantil Femenino 13-14 · Pescados Leto CD Gamarra – CB El Palo
+LOCATION:Colegio Gamarra\, C/Doctor Lazárraga 14\, Málaga\, Málaga
+GEO:36.72375;-4.44095
+DESCRIPTION:Infantil · Plata · Jornada 10\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-5374
+ 48
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537448
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537450@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270410T073000Z
+DTEND:20270410T093000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo – CB Rincón de La Victoria
+  Caro y Manu
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 11\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-5374
+ 50
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537450
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537455@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270417T103000Z
+DTEND:20270417T123000Z
+SUMMARY:Infantil Femenino 13-14 · MBK Celeste´13 – CB El Palo
+LOCATION:CEIP Tierno Galván\, Calle de Sófocles\, 1\, Málaga\, Málaga
+DESCRIPTION:Infantil · Plata · Jornada 12\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-5374
+ 55
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537455
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537459@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270424T073000Z
+DTEND:20270424T093000Z
+SUMMARY:Infantil Femenino 13-14 · CB El Palo – CP Mijas Autos Moliére B
+ aloncesto
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Infantil · Plata · Jornada 13\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-5374
+ 59
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537459
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537462@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270507T164500Z
+DTEND:20270507T184500Z
+SUMMARY:Infantil Femenino 13-14 · Framasa Deportivo Coín – CB El Palo
+LOCATION:Polideportivo Municipal Coín\, Calle San Boi s/n\, Coín\, Málag
+ a
+DESCRIPTION:Infantil · Plata · Jornada 14\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=infantil-femenino-13-14#p-5374
+ 62
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=infantil-femenino
+ -13-14#p-537462
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

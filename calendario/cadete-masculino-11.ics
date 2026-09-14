@@ -1,0 +1,271 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Cadete Masculino 11
+X-WR-CALDESC:Partidos de Cadete Masculino 11 (CB El Palo)\, temporada 2026/
+ 27. Se actualiza solo: horarios\, aplazamientos y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:525541@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261025T093000Z
+DTEND:20261025T113000Z
+SUMMARY:Cadete Masculino 11 · CB El Palo 58-92 MBK´12 Azul
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Plata · Jornada 2\nPista 1\nDerrota · parciales 20-
+ 17\, 11-21\, 14-24\, 13-30\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=cadete-masculino-11#p-525541
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-525541
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525543@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261108T113000Z
+DTEND:20261108T133000Z
+SUMMARY:Cadete Masculino 11 · CD Estudiantes Baloncesto Nerja 37-39 CB El 
+ Palo
+LOCATION:Pabellón Municipal de Nerja\, C/ Saturno s/n\, Nerja\, Málaga
+GEO:36.7554;-3.87474
+DESCRIPTION:Cadete · Plata · Jornada 3\nVictoria · parciales 15-10\, 11-
+ 6\, 8-18\, 3-5\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=cadete-masculino-11#p-525543
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-525543
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525546@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261115T090000Z
+DTEND:20261115T110000Z
+SUMMARY:Cadete Masculino 11 · CB El Palo 55-71 CB Benalmádena´11
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Plata · Jornada 4\nPista 1\nDerrota · parciales 16-
+ 20\, 17-22\, 10-11\, 12-18\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=cadete-masculino-11#p-525546
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-525546
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:525550@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261128T123000Z
+DTEND:20261128T143000Z
+SUMMARY:Cadete Masculino 11 · CB Salliver Fuengirola Higuerón Resort Cele
+ ste 28-48 CB El Palo
+LOCATION:Colegio Salliver\, Avda. Finlandia\, 4\, Fuengirola\, Málaga
+DESCRIPTION:Cadete · Plata · Jornada 5\nVictoria · parciales 6-10\, 4-7\
+ , 6-12\, 12-19\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=cadete-masculino-11#p-525550
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-525550
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536930@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261212T083000Z
+DTEND:20261212T103000Z
+SUMMARY:Cadete Masculino 11 · CB Rincón de La Victoria Palace Auto – CB
+  El Palo
+LOCATION:IES Puerta Axarquía\, P.º Filipinas\, 2\, 29720 La Cala del Mora
+ l\, Málaga\, Rincón de la Victoria\, Málaga
+DESCRIPTION:Cadete · Plata · Jornada 1\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-536930
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536930
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536933@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261220T093000Z
+DTEND:20261220T113000Z
+SUMMARY:Cadete Masculino 11 · CB El Palo – EB Alhaurín El Grande
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Plata · Jornada 2\nPista 1\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-53
+ 6933
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536933
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536940@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270124T093000Z
+DTEND:20270124T113000Z
+SUMMARY:Cadete Masculino 11 · CB El Palo – EBG´11
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Plata · Jornada 4\nPista 1\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-53
+ 6940
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536940
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536947@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270131T093000Z
+DTEND:20270131T113000Z
+SUMMARY:Cadete Masculino 11 · CB El Palo – Miramar Torremolinos'11 Blanc
+ o
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Plata · Jornada 5\nPista 1\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-53
+ 6947
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536947
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536949@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270205T181500Z
+DTEND:20270205T201500Z
+SUMMARY:Cadete Masculino 11 · Framasa Deportivo Coín – CB El Palo
+LOCATION:Polideportivo Municipal Coín\, Calle San Boi s/n\, Coín\, Málag
+ a
+DESCRIPTION:Cadete · Plata · Jornada 6\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-536949
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536949
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536954@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270214T093000Z
+DTEND:20270214T113000Z
+SUMMARY:Cadete Masculino 11 · CB El Palo – Kyomu CD Puerta Oscura
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Plata · Jornada 7\nPista 1\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-53
+ 6954
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536954
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536958@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270221T093000Z
+DTEND:20270221T113000Z
+SUMMARY:Cadete Masculino 11 · CB El Palo – CB Rincón de La Victoria Pal
+ ace Auto
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Plata · Jornada 8\nPista 1\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-53
+ 6958
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536958
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536961@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270306T103000Z
+DTEND:20270306T123000Z
+SUMMARY:Cadete Masculino 11 · EB Alhaurín El Grande – CB El Palo
+LOCATION:Polideportivo Municipal Alhaurín el Grande\, Arroyo de la Moraled
+ a s/n\, Alhaurín el Grande\, Málaga
+DESCRIPTION:Cadete · Plata · Jornada 9\nTodos los partidos: https://cbelp
+ alo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-536961
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536961
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536968@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270403T073000Z
+DTEND:20270403T093000Z
+SUMMARY:Cadete Masculino 11 · EBG´11 – CB El Palo
+LOCATION:Pistas exteriores de Los Guindos\, Avda. Gregorio Diego 44\, 29004
+ \, Málaga\, Málaga\, Málaga
+GEO:36.68879;-4.44953
+DESCRIPTION:Cadete · Plata · Jornada 11\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-536968
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536968
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536975@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270410T083000Z
+DTEND:20270410T103000Z
+SUMMARY:Cadete Masculino 11 · Miramar Torremolinos'11 Blanco – CB El Pal
+ o
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cadete · Plata · Jornada 12\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-536975
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536975
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536977@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270418T083000Z
+DTEND:20270418T103000Z
+SUMMARY:Cadete Masculino 11 · CB El Palo – Framasa Deportivo Coín
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete · Plata · Jornada 13\nPista 1\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-5
+ 36977
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536977
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536982@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270425T144500Z
+DTEND:20270425T164500Z
+SUMMARY:Cadete Masculino 11 · Kyomu CD Puerta Oscura – CB El Palo
+LOCATION:IES Jardines de Puerta Oscura\, C/Mirazucenas 6\, Málaga\, Málag
+ a
+GEO:36.73144;-4.43903
+DESCRIPTION:Cadete · Plata · Jornada 14\nTodos los partidos: https://cbel
+ palo.github.io/?periodo=temporada&equipos=cadete-masculino-11#p-536982
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 11#p-536982
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

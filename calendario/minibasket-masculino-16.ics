@@ -1,0 +1,335 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Minibasket Masculino 16 · Mario Martínez
+X-WR-CALDESC:Partidos de Minibasket Masculino 16 · Mario Martínez (CB El 
+ Palo)\, temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y r
+ esultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:529743@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261024T101500Z
+DTEND:20261024T121500Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · Rincón Basket Club '
+ 15 Jr Camperos 3-54 CB El Palo
+LOCATION:CEIP Carmen Martín Gaite\, Calle Ángeles Navas Atencia\, 12\, Ri
+ ncón de la Victoria\, Málaga
+GEO:36.721727;-4.283964
+DESCRIPTION:Minibasket · Oro · Jornada 1\nVictoria · parciales 2-29\, 1-
+ 10\, 0-15\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.i
+ o/?periodo=temporada&equipos=minibasket-masculino-16#p-529743
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-529743
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529749@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261114T103000Z
+DTEND:20261114T123000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo 47-6 AD As
+ unción Málaga
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 3\nVictoria · parciales 20-2\, 23
+ -2\, 4-2\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=minibasket-masculino-16#p-529749
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-529749
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529751@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261121T123000Z
+DTEND:20261121T143000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · EBG Fundación Unicaj
+ a 21-62 CB El Palo
+LOCATION:Pistas exteriores de Los Guindos\, Avda. Gregorio Diego 44\, 29004
+ \, Málaga\, Málaga\, Málaga
+GEO:36.68879;-4.44953
+DESCRIPTION:Minibasket · Oro · Jornada 4\nVictoria · parciales 0-13\, 9-
+ 13\, 0-15\, 2-8\, 10-12\, 0-1\nTodos los partidos: https://cbelpalo.github
+ .io/?periodo=temporada&equipos=minibasket-masculino-16#p-529751
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-529751
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529754@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261128T103000Z
+DTEND:20261128T123000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo 46-2 CB Sa
+ lliver Fuengirola Higuerón Resort Blanco
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 5\nVictoria · parciales 20-2\, 26
+ -0\, 0-0\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=minibasket-masculino-16#p-529754
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-529754
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537948@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261212T103000Z
+DTEND:20261212T123000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo – CB Ciu
+ dad de Melilla
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 1\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53794
+ 8
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537948
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537954@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261219T084500Z
+DTEND:20261219T104500Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB Alhaurín de La To
+ rre´15 – CB El Palo
+LOCATION:IES Capellania\, Urb. Capellanía\, Calle la Zarzuela\, Alhaurín 
+ de la Torre\, Málaga
+GEO:36.66619;-4.55039
+DESCRIPTION:Minibasket · Oro · Jornada 2\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53795
+ 4
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537954
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537955@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270116T103000Z
+DTEND:20270116T123000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · EBG´15 Fundación Un
+ icaja – CB El Palo
+LOCATION:Pistas exteriores de Los Guindos\, Avda. Gregorio Diego 44\, 29004
+ \, Málaga\, Málaga\, Málaga
+GEO:36.68879;-4.44953
+DESCRIPTION:Minibasket · Oro · Jornada 3\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53795
+ 5
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537955
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537962@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270123T103000Z
+DTEND:20270123T123000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo – Auton
+ áutica Barranco CAB Estepona ´15
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 4\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53796
+ 2
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537962
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537964@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270130T090000Z
+DTEND:20270130T110000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · Framasa Deportivo Co
+ ín – CB El Palo
+LOCATION:Polideportivo Municipal Coín\, Calle San Boi s/n\, Coín\, Málag
+ a
+DESCRIPTION:Minibasket · Oro · Jornada 5\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53796
+ 4
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537964
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537969@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270206T103000Z
+DTEND:20270206T123000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo – CB Ben
+ almádena´15
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 6\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53796
+ 9
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537969
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537973@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270213T110000Z
+DTEND:20270213T130000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CD Gamarra – CB El 
+ Palo
+LOCATION:Colegio Gamarra\, C/Doctor Lazárraga 14\, Málaga\, Málaga
+GEO:36.72375;-4.44095
+DESCRIPTION:Minibasket · Oro · Jornada 7\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53797
+ 3
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537973
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537976@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270306T113000Z
+DTEND:20270306T133000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB Ciudad de Melilla 
+ – CB El Palo
+LOCATION:Pistas Pepe Román (Girón) - CB Ciudad de Melilla\, Calle Guadiar
+ o 10\, 29003 \, Málaga\, Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 8\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53797
+ 6
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537976
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537982@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270313T103000Z
+DTEND:20270313T123000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo – CB Alh
+ aurín de La Torre´15
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 9\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-53798
+ 2
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537982
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537983@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270403T093000Z
+DTEND:20270403T113000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo – EBG´1
+ 5 Fundación Unicaja
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 10\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-5379
+ 83
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537983
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537990@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270410T110000Z
+DTEND:20270410T130000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · Autonáutica Barranco
+  CAB Estepona ´15 – CB El Palo
+LOCATION:Pabellón Cubierto "La Lobilla"\, Camino de los Molinos\, 11 \, Es
+ tepona\, Málaga
+GEO:36.43185;-5.14158
+DESCRIPTION:Minibasket · Oro · Jornada 11\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-5379
+ 90
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537990
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537992@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270417T093000Z
+DTEND:20270417T113000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo – Framas
+ a Deportivo Coín
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 12\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-5379
+ 92
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537992
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:537997@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270424T093000Z
+DTEND:20270424T113000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB Benalmádena´15 
+ – CB El Palo
+LOCATION:Polideportivo Ramón Rico Benalmádena Pueblo - ANEXO\, Polid. Ram
+ ón Rico Benalmádena Pueblo P.2\, Benalmádena\, Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 13\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-5379
+ 97
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-537997
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538001@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270508T093000Z
+DTEND:20270508T113000Z
+SUMMARY:Minibasket Masculino 16 · Mario Martínez · CB El Palo – CD Gam
+ arra
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 14\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16#p-5380
+ 01
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16#p-538001
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

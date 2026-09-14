@@ -1,0 +1,357 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Junior Masculino 09-10
+X-WR-CALDESC:Partidos de Junior Masculino 09-10 (CB El Palo)\, temporada 20
+ 26/27. Se actualiza solo: horarios\, aplazamientos y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:522359@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261003T073000Z
+DTEND:20261003T093000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo 67-36 CB Ciudad de Melilla
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 1\nPista 1\nVictoria · parciales 20-2
+ \, 15-13\, 17-9\, 15-12\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=junior-masculino-09-10#p-522359
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-522359
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:522366@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261024T073000Z
+DTEND:20261024T093000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo 52-70 CB Rincón de La Victori
+ a Inicia Xxi
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 3\nPista 1\nDerrota · parciales 10-16
+ \, 21-22\, 13-14\, 8-18\nTodos los partidos: https://cbelpalo.github.io/?p
+ eriodo=temporada&equipos=junior-masculino-09-10#p-522366
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-522366
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:522361@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261106T164000Z
+DTEND:20261106T184000Z
+SUMMARY:Junior Masculino 09-10 · CB Salliver Fuengirola Higuerón Resort B
+ lanco 78-56 CB El Palo
+LOCATION:Pabellón Training Center Higuerón\, Avda. del Higuerón s/n (Arr
+ oyo del jardín)\, Fuengirola\, Málaga
+DESCRIPTION:Junior · Oro · Jornada 2\nDerrota · parciales 14-16\, 20-13\
+ , 15-17\, 29-10\nTodos los partidos: https://cbelpalo.github.io/?periodo=t
+ emporada&equipos=junior-masculino-09-10#p-522361
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-522361
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:522370@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261108T174500Z
+DTEND:20261108T194500Z
+SUMMARY:Junior Masculino 09-10 · Dulce Hogar Inmobiliaria CD Puerta Oscura
+  43-59 CB El Palo
+LOCATION:IES Jardines de Puerta Oscura\, C/Mirazucenas 6\, Málaga\, Málag
+ a
+GEO:36.73144;-4.43903
+DESCRIPTION:Junior · Oro · Jornada 4\nVictoria · parciales 8-22\, 15-12\
+ , 9-12\, 11-13\nTodos los partidos: https://cbelpalo.github.io/?periodo=te
+ mporada&equipos=junior-masculino-09-10#p-522370
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-522370
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:522373@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261114T123000Z
+DTEND:20261114T143000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo 75-43 Nacex CB Torcal
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 5\nPista 1\nVictoria · parciales 14-9
+ \, 18-7\, 18-20\, 25-7\nTodos los partidos: https://cbelpalo.github.io/?pe
+ riodo=temporada&equipos=junior-masculino-09-10#p-522373
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-522373
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:522379@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261120T165000Z
+DTEND:20261120T185000Z
+SUMMARY:Junior Masculino 09-10 · Al Punto Grill CD Gamarra 56-50 CB El Pal
+ o
+LOCATION:Colegio Gamarra\, C/Doctor Lazárraga 14\, Málaga\, Málaga
+GEO:36.72375;-4.44095
+DESCRIPTION:Junior · Oro · Jornada 6\nDerrota · parciales 9-12\, 16-8\, 
+ 17-12\, 14-18\nTodos los partidos: https://cbelpalo.github.io/?periodo=tem
+ porada&equipos=junior-masculino-09-10#p-522379
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-522379
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:522380@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261128T083000Z
+DTEND:20261128T103000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo 74-86 Colegio El Pinar Gris
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 7\nPista 1\nDerrota · parciales 23-20
+ \, 13-20\, 15-25\, 23-21\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=junior-masculino-09-10#p-522380
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-522380
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536216@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261212T191500Z
+DTEND:20261212T211500Z
+SUMMARY:Junior Masculino 09-10 · Torrebasket "Cantera Inagotable" – CB E
+ l Palo
+LOCATION:Pabellón Paco Aguilar\, C. Verano\, 16\, 29700 Vélez-Málaga\, M
+ álaga\, Vélez-Málaga\, Málaga
+DESCRIPTION:Junior · Oro · Jornada 1\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-536216
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536216
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536221@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261219T083000Z
+DTEND:20261219T103000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo – Colegio El Pinar Gris
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 2\nPista 1\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-5
+ 36221
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536221
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536225@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270109T123000Z
+DTEND:20270109T143000Z
+SUMMARY:Junior Masculino 09-10 · Invictus Yacht CB San Pedro – CB El Pal
+ o
+LOCATION:Pabellón Sergio Scariolo\, C/ Lyon 1\, San Pedro de Alcántara\, 
+ Málaga
+DESCRIPTION:Junior · Oro · Jornada 3\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-536225
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536225
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536228@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270116T083000Z
+DTEND:20270116T103000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo – Teresianas
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 4\nPista 1\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-5
+ 36228
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536228
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536234@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270123T103000Z
+DTEND:20270123T123000Z
+SUMMARY:Junior Masculino 09-10 · Internet Web Solutions MBK´10 – CB El 
+ Palo
+LOCATION:CEIP Luis Buñuel\, C/ Tamayo y Baus\, 40\, Málaga\, Málaga
+DESCRIPTION:Junior · Oro · Jornada 5\nTodos los partidos: https://cbelpal
+ o.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-536234
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536234
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536235@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270130T103000Z
+DTEND:20270130T123000Z
+SUMMARY:Junior Masculino 09-10 · CB Salliver Fuengirola Higuerón Resort B
+ lanco – CB El Palo
+LOCATION:Pabellón Juanito\, RECINTO FERIAL\, Fuengirola\, Málaga
+DESCRIPTION:Junior · Oro · Jornada 6\nPista 2\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-5
+ 36235
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536235
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536242@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270206T083000Z
+DTEND:20270206T103000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo – Miramar Torremolinos
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 7\nPista 1\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-5
+ 36242
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536242
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536244@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270213T083000Z
+DTEND:20270213T103000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo – Torrebasket "Cantera Inago
+ table"
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 8\nPista 1\nTodos los partidos: https:
+ //cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-5
+ 36244
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536244
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536249@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270220T103000Z
+DTEND:20270220T123000Z
+SUMMARY:Junior Masculino 09-10 · Colegio El Pinar Gris – CB El Palo
+LOCATION:Colegio El Pinar\, Camino de la Acequia\, s/n\, Alhaurín de la To
+ rre\, Málaga
+DESCRIPTION:Junior · Oro · Jornada 9\nPista central\nTodos los partidos: 
+ https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-
+ 10#p-536249
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536249
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536253@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270306T083000Z
+DTEND:20270306T103000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo – Invictus Yacht CB San Pedr
+ o
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 10\nPista 1\nTodos los partidos: https
+ ://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-
+ 536253
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536253
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536256@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270313T123000Z
+DTEND:20270313T143000Z
+SUMMARY:Junior Masculino 09-10 · Teresianas – CB El Palo
+LOCATION:Colegio Teresianas\, C/ Cañadas de los Ingleses\, 4\, Málaga\, M
+ álaga
+GEO:36.72167;-4.40585
+DESCRIPTION:Junior · Oro · Jornada 11\nTodos los partidos: https://cbelpa
+ lo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-536256
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536256
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536262@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270403T073000Z
+DTEND:20270403T093000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo – Internet Web Solutions MBK
+ ´10
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 12\nPista 1\nTodos los partidos: https
+ ://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-
+ 536262
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536262
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536263@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270410T073000Z
+DTEND:20270410T093000Z
+SUMMARY:Junior Masculino 09-10 · CB El Palo – CB Salliver Fuengirola Hig
+ uerón Resort Blanco
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Junior · Oro · Jornada 13\nPista 1\nTodos los partidos: https
+ ://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-
+ 536263
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536263
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536270@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270417T110000Z
+DTEND:20270417T130000Z
+SUMMARY:Junior Masculino 09-10 · Miramar Torremolinos – CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Junior · Oro · Jornada 14\nTodos los partidos: https://cbelpa
+ lo.github.io/?periodo=temporada&equipos=junior-masculino-09-10#p-536270
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=junior-masculino-
+ 09-10#p-536270
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

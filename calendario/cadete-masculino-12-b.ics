@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Cadete Masculino 12 · Carlos Moncada
+X-WR-CALDESC:Partidos de Cadete Masculino 12 · Carlos Moncada (CB El Palo)
+ \, temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y result
+ ados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:526835@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261017T073000Z
+DTEND:20261017T093000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo 51-82 CB San Pe
+ dro Rojo
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 1\nPista 3\nDerrota · parc
+ iales 13-17\, 18-18\, 8-18\, 12-29\nTodos los partidos: https://cbelpalo.g
+ ithub.io/?periodo=temporada&equipos=cadete-masculino-12-b#p-526835
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-526835
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:526841@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261025T123000Z
+DTEND:20261025T143000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · Recoletas Salud´12 Marbel
+ la Basket 67-41 CB El Palo
+LOCATION:Pabellón Bello Horizonte - Carlos Cabezas\, Camino Cristo de los 
+ molinos 24\, 29603\, Marbella\, Marbella\, Málaga
+GEO:36.5129952;-4.858492
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 2\nDerrota · parciales 17-
+ 16\, 10-9\, 24-4\, 16-12\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=cadete-masculino-12-b#p-526841
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-526841
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:526849@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261107T083000Z
+DTEND:20261107T103000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo 65-57 MBK Blanc
+ o ´12
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 4\nPista 3\nVictoria · par
+ ciales 11-19\, 12-13\, 23-13\, 19-12\nTodos los partidos: https://cbelpalo
+ .github.io/?periodo=temporada&equipos=cadete-masculino-12-b#p-526849
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-526849
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:526851@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261114T083000Z
+DTEND:20261114T103000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · EBG Málaga 15-80 CB El Pa
+ lo
+LOCATION:IES Belén (Pabellón)\, Av. de Isaac Peral\, 16\, Carretera de C
+ ádiz\, 29004 Málaga\, Málaga\, Málaga
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 5\nVictoria · parciales 11
+ -19\, 2-23\, 0-18\, 2-20\nTodos los partidos: https://cbelpalo.github.io/?
+ periodo=temporada&equipos=cadete-masculino-12-b#p-526851
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-526851
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:526856@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261121T081500Z
+DTEND:20261121T101500Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo 34-64 Teresiana
+ s´12
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 6\nPista 3\nDerrota · parc
+ iales 8-13\, 9-12\, 10-24\, 7-15\nTodos los partidos: https://cbelpalo.git
+ hub.io/?periodo=temporada&equipos=cadete-masculino-12-b#p-526856
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-526856
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:526860@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261129T090000Z
+DTEND:20261129T110000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB Benalmádena´13 74-70 
+ CB El Palo
+LOCATION:Polideportivo Ramón Rico Benalmádena Pueblo - ANEXO\, Polid. Ram
+ ón Rico Benalmádena Pueblo P.2\, Benalmádena\, Málaga
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 7\nDerrota · parciales 18-
+ 24\, 22-8\, 20-18\, 14-20\nTodos los partidos: https://cbelpalo.github.io/
+ ?periodo=temporada&equipos=cadete-masculino-12-b#p-526860
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-526860
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536691@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261212T083000Z
+DTEND:20261212T103000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo – Miramar Tor
+ remolinos'12 Blanco
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 1\nPista 3\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculin
+ o-12-b#p-536691
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536691
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536697@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261219T083000Z
+DTEND:20261219T103000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB Benalmádena´12 – CB
+  El Palo
+LOCATION:Polideportivo Ramón Rico Benalmádena Pueblo - ANEXO\, Polid. Ram
+ ón Rico Benalmádena Pueblo P.2\, Benalmádena\, Málaga
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 2\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12-b#p-
+ 536697
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536697
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536705@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270123T083000Z
+DTEND:20270123T103000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo – EBG Málaga
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 4\nPista 3\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculin
+ o-12-b#p-536705
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536705
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536707@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270131T083000Z
+DTEND:20270131T103000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB Rincón de La Victoria 
+ Doña Juanita – CB El Palo
+LOCATION:Pabellón Rubén Ruzafa\, C/ Oleaje\, nº 1 (Torre de Benagalbón)
+ \, Rincón de la Victoria\, Málaga
+GEO:36.71454;-4.25326
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 5\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12-b#p-
+ 536707
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536707
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536712@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270206T083000Z
+DTEND:20270206T103000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo – Campanillas
+  MBK 12-13
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 6\nPista 3\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculin
+ o-12-b#p-536712
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536712
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536716@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270214T160000Z
+DTEND:20270214T180000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · Colegio El Pinar Gris – 
+ CB El Palo
+LOCATION:Colegio El Pinar\, Camino de la Acequia\, s/n\, Alhaurín de la To
+ rre\, Málaga
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 7\nPista central\nTodos los
+  partidos: https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-ma
+ sculino-12-b#p-536716
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536716
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536719@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270307T113000Z
+DTEND:20270307T133000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · Miramar Torremolinos'12 Bl
+ anco – CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 8\nTodos los partidos: http
+ s://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12-b#p-
+ 536719
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536719
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536725@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270313T083000Z
+DTEND:20270313T103000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo – CB Benalmá
+ dena´12
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 9\nPista 3\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculin
+ o-12-b#p-536725
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536725
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536733@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270403T093000Z
+DTEND:20270403T113000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · EBG Málaga – CB El Palo
+LOCATION:IES Emilio Prados\, C. Luis Barahona de Soto\, 16\, Carretera de C
+ ádiz\, 29004 Málaga\, Málaga\, Málaga
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 11\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12-b#p
+ -536733
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536733
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536735@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270410T073000Z
+DTEND:20270410T093000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo – CB Rincón 
+ de La Victoria Doña Juanita
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 12\nPista 3\nTodos los part
+ idos: https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculi
+ no-12-b#p-536735
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536735
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536740@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270417T080000Z
+DTEND:20270417T100000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · Campanillas MBK 12-13 – 
+ CB El Palo
+LOCATION:CEIP Francisco Quevedo\, Calle Tiziano\, 0 S/N Urbanización Brill
+ ante\, Málaga\, Málaga
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 13\nTodos los partidos: htt
+ ps://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-12-b#p
+ -536740
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536740
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:536744@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270424T073000Z
+DTEND:20270424T093000Z
+SUMMARY:Cadete Masculino 12 · Carlos Moncada · CB El Palo – Colegio El 
+ Pinar Gris
+LOCATION:Pabellón La Mosca\, C/ Cano Martín s/n\, Málaga\, Málaga
+GEO:36.7282;-4.37045
+DESCRIPTION:Cadete 1er Año · Plata · Jornada 14\nPista 3\nTodos los part
+ idos: https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculi
+ no-12-b#p-536744
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=cadete-masculino-
+ 12-b#p-536744
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

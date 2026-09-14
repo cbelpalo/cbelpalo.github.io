@@ -1,0 +1,315 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Minibasket Masculino 16 · Aurora Sola
+X-WR-CALDESC:Partidos de Minibasket Masculino 16 · Aurora Sola (CB El Palo
+ )\, temporada 2026/27. Se actualiza solo: horarios\, aplazamientos y resul
+ tados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:529794@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261113T170000Z
+DTEND:20261113T190000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · EB Alhaurín El Grande 60
+ -44 CB El Palo
+LOCATION:Polideportivo Municipal Alhaurín el Grande\, Arroyo de la Moraled
+ a s/n\, Alhaurín el Grande\, Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 2\nDerrota · parciales 17-5\, 11-
+ 3\, 4-20\, 9-6\, 10-6\, 9-4\nTodos los partidos: https://cbelpalo.github.i
+ o/?periodo=temporada&equipos=minibasket-masculino-16-b#p-529794
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-529794
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529793@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261121T110000Z
+DTEND:20261121T130000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CD Gamarra 50-9 CB El Pal
+ o
+LOCATION:Colegio Gamarra\, C/Doctor Lazárraga 14\, Málaga\, Málaga
+GEO:36.72375;-4.44095
+DESCRIPTION:Minibasket · Oro · Jornada 1\nDerrota · parciales 18-4\, 8-2
+ \, 14-3\, 10-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.io
+ /?periodo=temporada&equipos=minibasket-masculino-16-b#p-529793
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-529793
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529797@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261128T103000Z
+DTEND:20261128T123000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CB El Palo 79-39 Ortopedi
+ a El Cubano Torrebasket
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 3\nVictoria · parciales 12-4\, 10
+ -8\, 21-8\, 0-7\, 19-8\, 17-4\nTodos los partidos: https://cbelpalo.github
+ .io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-529797
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-529797
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538005@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261212T083000Z
+DTEND:20261212T103000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CB El Palo – CDC Los Ol
+ ivos
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 1\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 005
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538005
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538009@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CP Mijas Autos Moliére B
+ aloncesto – CB El Palo
+LOCATION:Ciudad deportiva Regino Hernández de Las Lagunas\, Camino del Alb
+ ero 14\, Mijas\, Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 2\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 009
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538009
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538012@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270116T103000Z
+DTEND:20270116T123000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CB El Palo – EBG Fundac
+ ión Unicaja
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 3\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 012
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538012
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538018@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270124T101500Z
+DTEND:20270124T121500Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · Ingeniería Ambiental CAB
+  Estepona 2016 – CB El Palo
+LOCATION:Pabellón Cubierto "La Lobilla"\, Camino de los Molinos\, 11 \, Es
+ tepona\, Málaga
+GEO:36.43185;-5.14158
+DESCRIPTION:Minibasket · Oro · Jornada 4\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 018
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538018
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538019@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270130T083000Z
+DTEND:20270130T103000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · Rincón Basket Club '15 H
+ ávaco – CB El Palo
+LOCATION:Pabellón Rubén Ruzafa\, C/ Oleaje\, nº 1 (Torre de Benagalbón)
+ \, Rincón de la Victoria\, Málaga
+GEO:36.71454;-4.25326
+DESCRIPTION:Minibasket · Oro · Jornada 5\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 019
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538019
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538026@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270206T103000Z
+DTEND:20270206T123000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CB El Palo – Maristas M
+ álaga
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 6\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 026
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538026
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538028@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270213T093000Z
+DTEND:20270213T113000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · Miramar Torremolinos' 15 
+ Blanco – CB El Palo
+LOCATION:Palacio San Miguel - Villa Deportiva de Torremolinos\, C/Pedro Nav
+ arro Bruna s/n\, Torremolinos\, Málaga
+DESCRIPTION:Minibasket · Oro · Jornada 7\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 028
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538028
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538033@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270307T160000Z
+DTEND:20270307T180000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CDC Los Olivos – CB El 
+ Palo
+LOCATION:Colegio Los Olivos\, Julio Verne\, 8\, Málaga\, Málaga
+GEO:36.73442;-4.46683
+DESCRIPTION:Minibasket · Oro · Jornada 8\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 033
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538033
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538037@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270313T103000Z
+DTEND:20270313T123000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CB El Palo – CP Mijas A
+ utos Moliére Baloncesto
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 9\nTodos los partidos: https://cbe
+ lpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-538
+ 037
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538037
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538040@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270403T113000Z
+DTEND:20270403T133000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · EBG Fundación Unicaja 
+ – CB El Palo
+LOCATION:Pistas exteriores de Los Guindos\, Avda. Gregorio Diego 44\, 29004
+ \, Málaga\, Málaga\, Málaga
+GEO:36.68879;-4.44953
+DESCRIPTION:Minibasket · Oro · Jornada 10\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-53
+ 8040
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538040
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538046@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270410T093000Z
+DTEND:20270410T113000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CB El Palo – Ingenierí
+ a Ambiental CAB Estepona 2016
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 11\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-53
+ 8046
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538046
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538047@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270417T093000Z
+DTEND:20270417T113000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CB El Palo – Rincón Ba
+ sket Club '15 Hávaco
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 12\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-53
+ 8047
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538047
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538054@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270424T073000Z
+DTEND:20270424T093000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · Maristas Málaga – CB E
+ l Palo
+LOCATION:Colegio HH Maristas\, C/Victoria 108\, Málaga\, Málaga
+GEO:36.72613;-4.41372
+DESCRIPTION:Minibasket · Oro · Jornada 13\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-53
+ 8054
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538054
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538056@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270508T093000Z
+DTEND:20270508T113000Z
+SUMMARY:Minibasket Masculino 16 · Aurora Sola · CB El Palo – Miramar To
+ rremolinos' 15 Blanco
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Oro · Jornada 14\nTodos los partidos: https://cb
+ elpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-16-b#p-53
+ 8056
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-16-b#p-538056
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

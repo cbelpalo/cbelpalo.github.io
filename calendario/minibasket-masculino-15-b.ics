@@ -1,0 +1,296 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB El Palo//Partidos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB El Palo · Minibasket Masculino 15 · Alejandro Sánchez
+X-WR-CALDESC:Partidos de Minibasket Masculino 15 · Alejandro Sánchez (CB 
+ El Palo)\, temporada 2026/27. Se actualiza solo: horarios\, aplazamientos 
+ y resultados.
+X-WR-TIMEZONE:Europe/Madrid
+X-APPLE-CALENDAR-COLOR:#E65D1E
+COLOR:orangered
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:529803@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261107T083000Z
+DTEND:20261107T103000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB El Palo 10-50 C
+ DC Los Olivos
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Bronce · Jornada 2\nDerrota · parciales 2-22\, 
+ 4-7\, 2-14\, 2-7\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github.
+ io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-529803
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-529803
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529805@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261117T183000Z
+DTEND:20261117T203000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · Academia Avda. And
+ alucía Basket Norte 60-20 CB El Palo
+LOCATION:IES Sierra Bermeja\, C. Potro de Córdoba\, 4\, Málaga\, Málaga
+DESCRIPTION:Minibasket · Bronce · Jornada 3\nDerrota · parciales 13-4\, 
+ 13-8\, 14-2\, 12-2\, 8-4\, 0-0\nTodos los partidos: https://cbelpalo.githu
+ b.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-529805
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-529805
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529808@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261121T083000Z
+DTEND:20261121T103000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB El Palo 8-49 CB
+  Benalmádena´15
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Bronce · Jornada 4\nDerrota · parciales 4-13\, 
+ 4-22\, 0-14\, 0-0\, 0-0\, 0-0\nTodos los partidos: https://cbelpalo.github
+ .io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-529808
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-529808
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:529812@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261128T123000Z
+DTEND:20261128T143000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CD Estudiantes Bal
+ oncesto Nerja 68-33 CB El Palo
+LOCATION:Pabellón Municipal de Nerja\, C/ Saturno s/n\, Nerja\, Málaga
+GEO:36.7554;-3.87474
+DESCRIPTION:Minibasket · Bronce · Jornada 5\nDerrota · parciales 15-7\, 
+ 2-7\, 21-4\, 5-10\, 7-0\, 18-5\nTodos los partidos: https://cbelpalo.githu
+ b.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-529812
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-529812
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538172@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB Rincón de La V
+ ictoria – CB El Palo
+LOCATION:Pabellón Rubén Ruzafa\, C/ Oleaje\, nº 1 (Torre de Benagalbón)
+ \, Rincón de la Victoria\, Málaga
+GEO:36.71454;-4.25326
+DESCRIPTION:Minibasket · Bronce · Jornada 1\nPista anexo\nTodos los parti
+ dos: https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masc
+ ulino-15-b#p-538172
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538172
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538177@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20261219T083000Z
+DTEND:20261219T103000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB El Palo – Kyo
+ mu CD Puerta Oscura
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Bronce · Jornada 2\nTodos los partidos: https://
+ cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-
+ 538177
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538177
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538181@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270117T090000Z
+DTEND:20270117T110000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · Iberoquinoa CB Tor
+ cal – CB El Palo
+LOCATION:Pabellón 15 de julio\, Calle Juan Pablo II\, nº2 \, Antequera\, 
+ Málaga
+DESCRIPTION:Minibasket · Bronce · Jornada 3\nTodos los partidos: https://
+ cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-
+ 538181
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538181
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538184@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270123T083000Z
+DTEND:20270123T103000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB El Palo – EBG
+  Málaga Fundación Unicaja
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Bronce · Jornada 4\nTodos los partidos: https://
+ cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-
+ 538184
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538184
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538190@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270130T123000Z
+DTEND:20270130T143000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CD Estudiantes Bal
+ oncesto Nerja – CB El Palo
+LOCATION:Pabellón Municipal de Nerja\, C/ Saturno s/n\, Nerja\, Málaga
+GEO:36.7554;-3.87474
+DESCRIPTION:Minibasket · Bronce · Jornada 5\nTodos los partidos: https://
+ cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-
+ 538190
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538190
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538198@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270213T083000Z
+DTEND:20270213T103000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB El Palo – CB 
+ Salliver Fuengirola Higuerón Resort Blanco
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Bronce · Jornada 7\nTodos los partidos: https://
+ cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-
+ 538198
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538198
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538200@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270220T083000Z
+DTEND:20270220T103000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB El Palo – CB 
+ Rincón de La Victoria
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Bronce · Jornada 8\nTodos los partidos: https://
+ cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-
+ 538200
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538200
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538205@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270307T103000Z
+DTEND:20270307T123000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · Kyomu CD Puerta Os
+ cura – CB El Palo
+LOCATION:IES Jardines de Puerta Oscura\, C/Mirazucenas 6\, Málaga\, Málag
+ a
+GEO:36.73144;-4.43903
+DESCRIPTION:Minibasket · Bronce · Jornada 9\nTodos los partidos: https://
+ cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p-
+ 538205
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538205
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538209@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270313T083000Z
+DTEND:20270313T103000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB El Palo – Ibe
+ roquinoa CB Torcal
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Bronce · Jornada 10\nTodos los partidos: https:/
+ /cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p
+ -538209
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538209
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538212@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270403T073000Z
+DTEND:20270403T093000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · EBG Málaga Fundac
+ ión Unicaja – CB El Palo
+LOCATION:Pistas exteriores de Los Guindos\, Avda. Gregorio Diego 44\, 29004
+ \, Málaga\, Málaga\, Málaga
+GEO:36.68879;-4.44953
+DESCRIPTION:Minibasket · Bronce · Jornada 11\nTodos los partidos: https:/
+ /cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p
+ -538212
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538212
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538218@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270410T073000Z
+DTEND:20270410T093000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB El Palo – CD 
+ Estudiantes Baloncesto Nerja
+LOCATION:CEIP Ramón del Valle Inclán\, Av. Pío Baroja nº 6\, Málaga\, 
+ Málaga
+GEO:36.72044;-4.36475
+DESCRIPTION:Minibasket · Bronce · Jornada 12\nTodos los partidos: https:/
+ /cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p
+ -538218
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538218
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:538226@cbelpalo
+DTSTAMP:20261205T154616Z
+DTSTART:20270424T093000Z
+DTEND:20270424T113000Z
+SUMMARY:Minibasket Masculino 15 · Alejandro Sánchez · CB Salliver Fuengi
+ rola Higuerón Resort Blanco – CB El Palo
+LOCATION:Colegio Salliver\, Avda. Finlandia\, 4\, Fuengirola\, Málaga
+DESCRIPTION:Minibasket · Bronce · Jornada 14\nTodos los partidos: https:/
+ /cbelpalo.github.io/?periodo=temporada&equipos=minibasket-masculino-15-b#p
+ -538226
+URL:https://cbelpalo.github.io/?periodo=temporada&equipos=minibasket-mascul
+ ino-15-b#p-538226
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
